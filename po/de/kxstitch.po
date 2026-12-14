@@ -2,20 +2,21 @@
 # This file is distributed under the same license as the kxstitch package.
 # SPDX-FileCopyrightText: 2014, 2022 Frederik Schwarzer <schwarzer@kde.org>
 # SPDX-FileCopyrightText: 2014-2018, 2021 Burkhard Lück <lueck@hube-lueck.de>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: kxstitch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-15 00:43+0000\n"
-"PO-Revision-Date: 2022-02-26 03:32+0100\n"
-"Last-Translator: Frederik Schwarzer <schwarzer@kde.org>\n"
+"PO-Revision-Date: 2026-12-11 13:41+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 21.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #. i18n: ectx: label, entry (Editor_BackgroundColor), group (editor)
 #: kxstitch.kcfg:10
@@ -182,10 +183,9 @@ msgstr "Anzeigeart der französischen Knoten."
 
 #. i18n: ectx: label, entry (Renderer_ShowCenter), group (renderer)
 #: kxstitch.kcfg:148
-#, fuzzy, kde-format
-#| msgid "Show a border around the pattern"
+#, kde-format
 msgid "Show the center of the pattern"
-msgstr "Einen Rand um die Muster anzeigen"
+msgstr "Die Mitte des Musters anzeigen"
 
 #. i18n: ectx: label, entry (Document_Width), group (document)
 #: kxstitch.kcfg:155
@@ -247,14 +247,13 @@ msgstr ""
 #: kxstitch.kcfg:203
 #, kde-format
 msgid "Ignore a selected color when importing"
-msgstr ""
+msgstr "Eine bestimmte Farbe beim Importieren ignorieren"
 
 #. i18n: ectx: label, entry (Import_IgnoreColorValue), group (import)
 #: kxstitch.kcfg:207
-#, fuzzy, kde-format
-#| msgid "The color of the border"
+#, kde-format
 msgid "The color to be ignored when importing"
-msgstr "Die Farbe des Rands"
+msgstr "Die beim Import zu ignorierende Farbe"
 
 #. i18n: ectx: label, entry (Import_PatternScale), group (import)
 #: kxstitch.kcfg:211
@@ -649,6 +648,8 @@ msgstr "Die Textfarbe"
 #, kde-format
 msgid "The directory last used to open or save a pattern"
 msgstr ""
+"Der Ordner, der zuletzt zum Öffnen oder Speichern eines Musters verwendet "
+"wurde"
 
 #. i18n: ectx: label, entry (RecentDirectories_Images), group (recentDirectories)
 #: kxstitch.kcfg:518
@@ -1516,10 +1517,9 @@ msgid "Images (*.bmp *.gif *.jpg *.png *.pbm *.pgm *.ppm *.xbm *.xpm *.svg)"
 msgstr "Bilder (*.bmp *.gif *.jpg *.png *.pbm *.pgm *.ppm *.xbm *.xpm *.svg)"
 
 #: src/MainWindow.cpp:268
-#, fuzzy, kde-format
-#| msgid "Revert changes to document?"
+#, kde-format
 msgid "Save changes to document?"
-msgstr "Änderungen am Dokument zurücknehmen?"
+msgstr "Änderungen am Dokument speichern?"
 
 #: src/MainWindow.cpp:277
 #, kde-format
@@ -1534,7 +1534,7 @@ msgstr "Datei öffnen"
 #: src/MainWindow.cpp:313
 #, kde-format
 msgid "KXStitch Patterns (*.kxs);;PC Stitch Patterns (*.pat);;All Files (*)"
-msgstr ""
+msgstr "KXStitch-Muster (*.kxs);;PC Stickmuster (*.pat);;Alle Dateien (*)"
 
 #: src/MainWindow.cpp:354
 #, kde-format
@@ -1596,18 +1596,15 @@ msgstr "Änderungen am Dokument zurücknehmen?"
 #, kde-format
 msgctxt "@action:button"
 msgid "Revert"
-msgstr ""
+msgstr "Rückgängig"
 
 #: src/MainWindow.cpp:569
-#, fuzzy, kde-format
-#| msgid ""
-#| "Failed to read the file.\n"
-#| "%1."
+#, kde-format
 msgid ""
 "Failed to load the image file.\n"
 "%1"
 msgstr ""
-"Das Lesen der Datei ist fehlgeschlagen.\n"
+"Das Laden der Bilddatei ist fehlgeschlagen.\n"
 "%1"
 
 #: src/MainWindow.cpp:576
@@ -1899,10 +1896,9 @@ msgid "Color Highlight"
 msgstr ""
 
 #: src/MainWindow.cpp:1696
-#, fuzzy, kde-format
-#| msgid "Show knots"
+#, kde-format
 msgid "Show Center"
-msgstr "Knoten anzeigen"
+msgstr "Mitte anzeigen"
 
 #: src/MainWindow.cpp:1702
 #, kde-format
@@ -1963,11 +1959,10 @@ msgid ""
 msgstr ""
 
 #: src/NewFlossDlg.cpp:76
-#, fuzzy, kde-format
-#| msgid "Overwrite"
+#, kde-format
 msgctxt "@action:button"
 msgid "Do Not Overwrite"
-msgstr "Überschreiben"
+msgstr "Nicht überschreiben"
 
 #: src/Page.cpp:217
 #, kde-format
@@ -2092,18 +2087,16 @@ msgid "Page ${page}"
 msgstr "Seite ${page}"
 
 #: src/SchemeManager.cpp:129
-#, fuzzy, kde-format
-#| msgid "Failed to open the file %1"
+#, kde-format
 msgid "Cannot open file: %1"
-msgstr "Das Öffnen der Datei %1 ist fehlgeschlagen"
+msgstr "Datei kann nicht geöffnet werden: %1"
 
 #: src/SchemeManager.cpp:129 src/SchemeManager.cpp:136
 #: src/SchemeManager.cpp:145 src/SchemeManager.cpp:153
 #: src/SchemeManager.cpp:161 src/SchemeManager.cpp:216
-#, fuzzy, kde-format
-#| msgid "No error"
+#, kde-format
 msgid "Error"
-msgstr "Kein Fehler"
+msgstr "Fehler"
 
 #: src/SchemeManager.cpp:136
 #, kde-format
@@ -2116,10 +2109,9 @@ msgid "Error creating instance of a FlossScheme for scheme: %1"
 msgstr ""
 
 #: src/SchemeManager.cpp:153
-#, fuzzy, kde-format
-#| msgid "This does not appear to be a valid symbol file"
+#, kde-format
 msgid "File %1 does not appear to be a floss scheme"
-msgstr "Dies scheint keine gültige Symboldatei zu sein"
+msgstr "Die Datei %1 scheint kein gültiges Stickgarnschema zu sein"
 
 #: src/SchemeManager.cpp:161
 #, kde-format
@@ -2129,7 +2121,7 @@ msgstr ""
 #: src/SchemeManager.cpp:216
 #, kde-format
 msgid "Malformed XML in file: %1"
-msgstr ""
+msgstr "Ungültiges XML in der Datei: %1"
 
 #: src/SchemeManager.cpp:239 src/SchemeManager.cpp:248
 #, kde-format
@@ -2143,7 +2135,7 @@ msgstr ""
 #: src/Stitch.cpp:66
 #, kde-format
 msgid "Stitch version %1"
-msgstr ""
+msgstr "Stichversion %1"
 
 #: src/Stitch.cpp:327
 #, kde-format
@@ -2153,12 +2145,12 @@ msgstr ""
 #: src/Stitch.cpp:407
 #, kde-format
 msgid "Backstitch version %1"
-msgstr ""
+msgstr "Rückstichversion %1"
 
 #: src/Stitch.cpp:467
 #, kde-format
 msgid "Knot version %1"
-msgstr ""
+msgstr "Knotenversion %1"
 
 #: src/StitchData.cpp:1121
 #, kde-format
@@ -2168,7 +2160,7 @@ msgstr ""
 #: src/StitchData.cpp:1126
 #, kde-format
 msgid "Failed reading stitch data"
-msgstr ""
+msgstr "Lesen der Stichdaten fehlgeschlagen"
 
 #: src/Symbol.cpp:300
 #, kde-format
@@ -2366,10 +2358,9 @@ msgstr "Stiche anzeigen"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_Renderer_RenderStitchHints)
 #: ui/EditorConfigPage.ui:266
-#, fuzzy, kde-format
-#| msgid "Show stitches"
+#, kde-format
 msgid "Show stitch hints"
-msgstr "Stiche anzeigen"
+msgstr "Stichhinweise anzeigen"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_Renderer_RenderBackstitches)
 #. i18n: ectx: property (text), widget (QCheckBox, ShowBackstitches)
@@ -2460,7 +2451,7 @@ msgstr "Schriftgröße"
 #: ui/LibraryPatternProperties.ui:41 ui/PaletteConfigPage.ui:26
 #, kde-format
 msgid "Floss scheme"
-msgstr ""
+msgstr "Stickgarnschema"
 
 #. i18n: ectx: property (title), widget (QGroupBox, PatternSize)
 #: ui/FileProperties.ui:63 ui/PatternConfigPage.ui:20
@@ -2908,7 +2899,7 @@ msgstr ""
 #: ui/LibraryConfigPage.ui:73
 #, kde-format
 msgid "Line spacing"
-msgstr ""
+msgstr "Zeilenabstand"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: ui/LibraryConfigPage.ui:83
@@ -3045,7 +3036,7 @@ msgstr "Symbolbibliothek"
 #: ui/PaletteManager.ui:59
 #, kde-format
 msgid "&Search:"
-msgstr ""
+msgstr "&Suchen:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: ui/PaletteManager.ui:217
@@ -3069,7 +3060,7 @@ msgstr ""
 #: ui/PaletteManager.ui:252
 #, kde-format
 msgid "&Next"
-msgstr ""
+msgstr "&Weiter"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ui/PaletteManager.ui:264
@@ -3087,7 +3078,7 @@ msgstr "Textfeld"
 #: ui/PaletteManager.ui:296
 #, kde-format
 msgid "Calibrate Flosses"
-msgstr ""
+msgstr "Stickgarne kalibrieren"
 
 #. i18n: ectx: property (text), widget (QPushButton, PickColor)
 #: ui/PaletteManager.ui:303
@@ -3105,10 +3096,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, ReassignSymbols)
 #: ui/PaletteManager.ui:313
-#, fuzzy, kde-format
-#| msgid "Symbols"
+#, kde-format
 msgid "Reassign Symbols"
-msgstr "Symbole"
+msgstr "Symbole neu zuordnen"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, PatternConfigPage)
 #: ui/PatternConfigPage.ui:14
