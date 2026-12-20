@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-15 00:43+0000\n"
-"PO-Revision-Date: 2026-10-15 12:00+0300\n"
+"PO-Revision-Date: 2026-12-19 09:39+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -831,7 +831,7 @@ msgstr "Свойства файла"
 #: ui/ImportImage.ui:14
 #, kde-format
 msgid "Import Image"
-msgstr "Импорт изображения..."
+msgstr "Импорт изображения"
 
 #: src/Commands.cpp:76
 #, kde-format
@@ -1499,7 +1499,7 @@ msgstr "Удалить эту схему."
 #: src/LibraryPatternPropertiesDlg.cpp:30 ui/LibraryPatternProperties.ui:14
 #, kde-format
 msgid "Library Pattern Properties"
-msgstr "Свойства библиотеки схемы"
+msgstr "Свойства библиотечной схемы"
 
 #: src/LibraryTreeWidget.cpp:70
 #, kde-format
@@ -1970,7 +1970,7 @@ msgstr "Показывать французские узлы"
 #: src/MainWindow.cpp:1720
 #, kde-format
 msgid "Show Grid"
-msgstr "Показать сетку"
+msgstr "Показывать сетку"
 
 #: src/MainWindow.cpp:1726
 #, kde-format
@@ -1996,7 +1996,7 @@ msgstr "Импортированное изображение"
 #: src/NewFlossDlg.cpp:27 ui/PaletteManager.ui:282
 #, kde-format
 msgid "New Floss"
-msgstr "Добавить нить"
+msgstr "Добавить нитку"
 
 #: src/NewFlossDlg.cpp:76 src/PrintSetupDlg.cpp:457
 #, kde-format
@@ -3233,7 +3233,7 @@ msgstr "Выбрать размер бумаги"
 #: ui/PrinterConfigPage.ui:56 ui/PrintSetup.ui:227
 #, kde-format
 msgid "Portrait"
-msgstr "Портретная"
+msgstr "Книжная"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, Orientation)
 #. i18n: ectx: property (text), widget (QRadioButton, LandscapeRadioButton)
