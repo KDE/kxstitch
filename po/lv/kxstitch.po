@@ -1,0 +1,3537 @@
+# Latvian translation for kxstitch.
+# This file is distributed under the same license as the kxstitch package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kxstitch\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-15 00:43+0000\n"
+"PO-Revision-Date: 2026-12-23 10:45+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#. i18n: ectx: label, entry (Editor_BackgroundColor), group (editor)
+#: kxstitch.kcfg:10
+#, kde-format
+msgid "The background color."
+msgstr "Fona krāsa."
+
+#. i18n: ectx: label, entry (Editor_ThickLineColor), group (editor)
+#: kxstitch.kcfg:14
+#, kde-format
+msgid "The color of the editors thick lines."
+msgstr "Redaktora biezo līniju krāsa."
+
+#. i18n: ectx: label, entry (Editor_ThinLineColor), group (editor)
+#: kxstitch.kcfg:18
+#, kde-format
+msgid "The color of the editors thin lines."
+msgstr "Redaktora plāno līniju krāsa."
+
+#. i18n: ectx: label, entry (Editor_ThickLineWidth), group (editor)
+#: kxstitch.kcfg:22
+#, kde-format
+msgid "The width of the major grid lines."
+msgstr "Režģa galveno līniju platums."
+
+#. i18n: ectx: label, entry (Editor_ThinLineWidth), group (editor)
+#: kxstitch.kcfg:26
+#, kde-format
+msgid "The width of the minor grid lines."
+msgstr "Režģa palīglīniju platums."
+
+#. i18n: ectx: label, entry (Editor_CellHorizontalGrouping), group (editor)
+#: kxstitch.kcfg:30
+#, kde-format
+msgid "The number of cells making up a horizontal group."
+msgstr "Šūnu skaits horizontālā grupā."
+
+#. i18n: ectx: label, entry (Editor_CellVerticalGrouping), group (editor)
+#: kxstitch.kcfg:34
+#, kde-format
+msgid "The number of cells making up a vertical group."
+msgstr "Šūnu skaits vertikālā grupā."
+
+#. i18n: ectx: label, entry (Editor_HorizontalClothCount), group (editor)
+#: kxstitch.kcfg:38
+#, kde-format
+msgid "The horizontal cloth count."
+msgstr "Auduma blīvums horizontāli."
+
+#. i18n: ectx: label, entry (Editor_VerticalClothCount), group (editor)
+#: kxstitch.kcfg:42
+#, kde-format
+msgid "The vertical cloth count."
+msgstr "Auduma blīvums vertikāli."
+
+#. i18n: ectx: label, entry (Editor_ClothCountUnits), group (editor)
+#. i18n: ectx: label, entry (Document_UnitsFormat), group (document)
+#: kxstitch.kcfg:46 kxstitch.kcfg:163
+#, kde-format
+msgid "The cloth count units."
+msgstr "Auduma blīvuma mērvienības."
+
+#. i18n: ectx: label, entry (Editor_ClothCountLink), group (editor)
+#: kxstitch.kcfg:55
+#, kde-format
+msgid "Square cells"
+msgstr "Kvadrātiskas šūnas"
+
+#. i18n: ectx: label, entry (Editor_HorizontalScaleHeight), group (editor)
+#: kxstitch.kcfg:59
+#, kde-format
+msgid "The height of the horizontal ruler."
+msgstr "Horizontālā lineāla augstums."
+
+#. i18n: ectx: label, entry (Editor_VerticalScaleWidth), group (editor)
+#: kxstitch.kcfg:63
+#, kde-format
+msgid "The width of the vertical ruler."
+msgstr "Vertikālā lineāla platums."
+
+#. i18n: ectx: label, entry (Editor_FormatScalesAs), group (editor)
+#: kxstitch.kcfg:67
+#, kde-format
+msgid "The display units for a scale."
+msgstr "Skalas attēlošanas mērvienības."
+
+#. i18n: ectx: label, entry (Editor_MinimumZoomFactor), group (editor)
+#: kxstitch.kcfg:76
+#, kde-format
+msgid "The minimum zoom factor"
+msgstr "Minimālais tālummaiņas koeficients"
+
+#. i18n: ectx: label, entry (Editor_MaximumZoomFactor), group (editor)
+#: kxstitch.kcfg:80
+#, kde-format
+msgid "The maximum zoom factor"
+msgstr "Maksimālais tālummaiņas koeficients"
+
+#. i18n: ectx: label, entry (Editor_DefaultZoomFactor), group (editor)
+#: kxstitch.kcfg:84
+#, kde-format
+msgid "The default zoom factor"
+msgstr "Noklusējuma tālummaiņas koeficients"
+
+#. i18n: ectx: label, entry (Renderer_ColorHilight), group (renderer)
+#: kxstitch.kcfg:91
+#, kde-format
+msgid "Enable color highlighting mode"
+msgstr "Ieslēgt krāsu izcelšanas režīmu"
+
+#. i18n: ectx: label, entry (Renderer_RenderBackgroundImages), group (renderer)
+#: kxstitch.kcfg:95
+#, kde-format
+msgid "Render the background images"
+msgstr "Renderēt fona attēlus"
+
+#. i18n: ectx: label, entry (Renderer_RenderGrid), group (renderer)
+#: kxstitch.kcfg:99
+#, kde-format
+msgid "Render the grid"
+msgstr "Renderēt režģi"
+
+#. i18n: ectx: label, entry (Renderer_RenderStitches), group (renderer)
+#: kxstitch.kcfg:103
+#, kde-format
+msgid "Render the stitches"
+msgstr "Renderēt dūrienus"
+
+#. i18n: ectx: label, entry (Renderer_RenderBackstitches), group (renderer)
+#: kxstitch.kcfg:107
+#, kde-format
+msgid "Render the backstitches"
+msgstr "Renderēt atpakaļdūrienus"
+
+#. i18n: ectx: label, entry (Renderer_RenderFrenchKnots), group (renderer)
+#: kxstitch.kcfg:111
+#, kde-format
+msgid "Render the french knots"
+msgstr "Renderēt franču mezgliņus"
+
+#. i18n: ectx: label, entry (Renderer_RenderStitchHints), group (renderer)
+#: kxstitch.kcfg:115
+#, kde-format
+msgid "Render stitch hints for colored blocks"
+msgstr "Renderēt dūrienu norādes krāsu blokiem"
+
+#. i18n: ectx: label, entry (Renderer_RenderStitchesAs), group (renderer)
+#: kxstitch.kcfg:119
+#, kde-format
+msgid "How to display stitches."
+msgstr "Kā attēlot dūrienus."
+
+#. i18n: ectx: label, entry (Renderer_RenderBackstitchesAs), group (renderer)
+#: kxstitch.kcfg:130
+#, kde-format
+msgid "How to display backstitches."
+msgstr "Kā attēlot atpakaļdūrienus."
+
+#. i18n: ectx: label, entry (Renderer_RenderKnotsAs), group (renderer)
+#: kxstitch.kcfg:138
+#, kde-format
+msgid "How to display french knots."
+msgstr "Kā attēlot franču mezgliņus."
+
+#. i18n: ectx: label, entry (Renderer_ShowCenter), group (renderer)
+#: kxstitch.kcfg:148
+#, kde-format
+msgid "Show the center of the pattern"
+msgstr "Rādīt raksta centru"
+
+#. i18n: ectx: label, entry (Document_Width), group (document)
+#: kxstitch.kcfg:155
+#, kde-format
+msgid "The default width of a new pattern in the units specified."
+msgstr "Jauna raksta noklusējuma platums norādītajās mērvienībās."
+
+#. i18n: ectx: label, entry (Document_Height), group (document)
+#: kxstitch.kcfg:159
+#, kde-format
+msgid "The default height of a new pattern in the units specified."
+msgstr "Jauna raksta noklusējuma augstums norādītajās mērvienībās."
+
+#. i18n: ectx: label, entry (Document_Min_Width), group (document)
+#: kxstitch.kcfg:172
+#, kde-format
+msgid "The minimum width of a pattern in the units specified."
+msgstr "Raksta minimālais platums norādītajās mērvienībās."
+
+#. i18n: ectx: label, entry (Document_Min_Height), group (document)
+#: kxstitch.kcfg:176
+#, kde-format
+msgid "The minimum height of a pattern in the units specified."
+msgstr "Raksta minimālais augstums norādītajās mērvienībās."
+
+#. i18n: ectx: label, entry (Document_Max_Width), group (document)
+#: kxstitch.kcfg:180
+#, kde-format
+msgid "The maximum width of a pattern in the units specified."
+msgstr "Raksta maksimālais platums norādītajās mērvienībās."
+
+#. i18n: ectx: label, entry (Document_Max_Height), group (document)
+#: kxstitch.kcfg:184
+#, kde-format
+msgid "The maximum height of a pattern in the units specified."
+msgstr "Raksta maksimālais augstums norādītajās mērvienībās."
+
+#. i18n: ectx: label, entry (Import_UseMaximumColors), group (import)
+#: kxstitch.kcfg:191
+#, kde-format
+msgid "Use a maximum number of colors"
+msgstr "Izmantot maksimālo krāsu skaitu"
+
+#. i18n: ectx: label, entry (Import_MaximumColors), group (import)
+#: kxstitch.kcfg:195
+#, kde-format
+msgid "Maximum number of colors"
+msgstr "Maksimālais krāsu skaits"
+
+#. i18n: ectx: label, entry (Import_UseFractionals), group (import)
+#: kxstitch.kcfg:199
+#, kde-format
+msgid "Use fractional stitches for finer detail"
+msgstr "Izmantot daļējus dūrienus smalkākām detaļām"
+
+#. i18n: ectx: label, entry (Import_IgnoreColor), group (import)
+#: kxstitch.kcfg:203
+#, kde-format
+msgid "Ignore a selected color when importing"
+msgstr "Importējot ignorēt izvēlēto krāsu"
+
+#. i18n: ectx: label, entry (Import_IgnoreColorValue), group (import)
+#: kxstitch.kcfg:207
+#, kde-format
+msgid "The color to be ignored when importing"
+msgstr "Krāsa, ko ignorēt importējot"
+
+#. i18n: ectx: label, entry (Import_PatternScale), group (import)
+#: kxstitch.kcfg:211
+#, kde-format
+msgid ""
+"Pattern scale as a percentage of the image size, 0 to fit the default "
+"document size"
+msgstr ""
+"Raksta mērogs procentos no attēla izmēra; 0 — ietilpināt noklusējuma "
+"dokumenta izmērā"
+
+#. i18n: ectx: label, entry (Palette_DefaultScheme), group (palette)
+#: kxstitch.kcfg:220
+#, kde-format
+msgid "The default floss scheme to be used for new documents."
+msgstr "Noklusējuma diegu sērija jauniem dokumentiem."
+
+#. i18n: ectx: label, entry (Palette_DefaultSymbolLibrary), group (palette)
+#: kxstitch.kcfg:224
+#, kde-format
+msgid "The default symbol library to be used for new documents."
+msgstr "Noklusējuma simbolu bibliotēka jauniem dokumentiem."
+
+#. i18n: ectx: label, entry (Palette_StitchStrands), group (palette)
+#: kxstitch.kcfg:228
+#, kde-format
+msgid "The default number of strands used for stitches."
+msgstr "Noklusējuma pavedienu skaits dūrieniem."
+
+#. i18n: ectx: label, entry (Palette_BackstitchStrands), group (palette)
+#: kxstitch.kcfg:232
+#, kde-format
+msgid "The default number of strands used for backstitches."
+msgstr "Noklusējuma pavedienu skaits atpakaļdūrieniem."
+
+#. i18n: ectx: label, entry (Palette_ShowSymbols), group (palette)
+#: kxstitch.kcfg:236
+#, kde-format
+msgid "Display the symbols in the palette."
+msgstr "Rādīt simbolus paletē."
+
+#. i18n: ectx: label, entry (Palette_SymbolsAntialiased), group (palette)
+#: kxstitch.kcfg:240
+#, kde-format
+msgid "Display the symbols antialiased"
+msgstr "Rādīt simbolus nogludinātus"
+
+#. i18n: ectx: label, entry (Icon_DefaultSize), group (library)
+#: kxstitch.kcfg:247
+#, kde-format
+msgid "The default size of icons shown in the icon view"
+msgstr "Ikonu skatā rādīto ikonu noklusējuma izmērs"
+
+#. i18n: ectx: label, entry (Alphabet_UseCapsLock), group (alphabet)
+#: kxstitch.kcfg:254
+#, kde-format
+msgid "Should character selection honor the caps lock key"
+msgstr "Vai rakstzīmju izvēlei ievērot Caps Lock taustiņu"
+
+#. i18n: ectx: label, entry (Alphabet_SpaceWidth), group (alphabet)
+#: kxstitch.kcfg:258
+#, kde-format
+msgid "The default width of a space in cells"
+msgstr "Atstarpes noklusējuma platums šūnās"
+
+#. i18n: ectx: label, entry (Alphabet_WordWrap), group (alphabet)
+#: kxstitch.kcfg:262
+#, kde-format
+msgid "Should a space cause word wrapping at the right edge of the pattern"
+msgstr "Vai atstarpe raksta labajā malā pārnes vārdu jaunā rindā"
+
+#. i18n: ectx: label, entry (Alphabet_LineSpacing), group (alphabet)
+#: kxstitch.kcfg:266
+#, kde-format
+msgid "The number of cells between lines of text"
+msgstr "Šūnu skaits starp teksta rindām"
+
+#. i18n: ectx: label, entry (Alphabet_ExtendPatternWidth), group (alphabet)
+#: kxstitch.kcfg:270
+#, kde-format
+msgid "The number of cells to be added when extending the pattern right"
+msgstr "Pievienojamo šūnu skaits, paplašinot rakstu pa labi"
+
+#. i18n: ectx: label, entry (Alphabet_ExtendPatternHeight), group (alphabet)
+#: kxstitch.kcfg:274
+#, kde-format
+msgid "The number of cells to be added when extending the pattern down"
+msgstr "Pievienojamo šūnu skaits, paplašinot rakstu uz leju"
+
+#. i18n: ectx: label, entry (ToolShapes_UseFractionals), group (tool)
+#: kxstitch.kcfg:281
+#, kde-format
+msgid "Should the shapes tools use fractional stitches"
+msgstr "Vai figūru rīkiem izmantot daļējus dūrienus"
+
+#. i18n: ectx: label, entry (TextTool_FontFamily), group (tool)
+#: kxstitch.kcfg:285
+#, kde-format
+msgid "The font family to be used in the TextToolDlg"
+msgstr "Fontu saime teksta rīka dialoglodziņā"
+
+#. i18n: ectx: label, entry (TextTool_FontSize), group (tool)
+#: kxstitch.kcfg:289
+#, kde-format
+msgid "The text size in pixels"
+msgstr "Teksta izmērs pikseļos"
+
+#. i18n: ectx: label, entry (Tool_MakesCopies), group (tool)
+#: kxstitch.kcfg:293
+#, kde-format
+msgid "Does mirroring and copying make copies"
+msgstr "Vai spoguļošana un kopēšana veido kopijas"
+
+#. i18n: ectx: label, entry (Page_MarginLeft), group (printer)
+#: kxstitch.kcfg:300
+#, kde-format
+msgid "The page left margin"
+msgstr "Lappuses kreisā mala"
+
+#. i18n: ectx: label, entry (Page_MarginTop), group (printer)
+#: kxstitch.kcfg:304
+#, kde-format
+msgid "The page top margin"
+msgstr "Lappuses augšējā mala"
+
+#. i18n: ectx: label, entry (Page_MarginRight), group (printer)
+#: kxstitch.kcfg:308
+#, kde-format
+msgid "The page right margin"
+msgstr "Lappuses labā mala"
+
+#. i18n: ectx: label, entry (Page_MarginBottom), group (printer)
+#: kxstitch.kcfg:312
+#, kde-format
+msgid "The page bottom margin"
+msgstr "Lappuses apakšējā mala"
+
+#. i18n: ectx: label, entry (Page_ShowGrid), group (printer)
+#: kxstitch.kcfg:316
+#, kde-format
+msgid "Show the layout editor"
+msgstr "Rādīt izkārtojuma redaktoru"
+
+#. i18n: ectx: label, entry (Page_GridSize), group (printer)
+#: kxstitch.kcfg:320
+#, kde-format
+msgid "The grid size in mm"
+msgstr "Režģa izmērs mm"
+
+#. i18n: ectx: label, entry (Page_Size), group (printer)
+#: kxstitch.kcfg:324
+#, kde-format
+msgid "The default page size"
+msgstr "Noklusējuma lappuses izmērs"
+
+#. i18n: ectx: label, entry (Page_Orientation), group (printer)
+#: kxstitch.kcfg:328
+#, kde-format
+msgid "The default page orientation"
+msgstr "Noklusējuma lappuses orientācija"
+
+#. i18n: ectx: label, entry (Page_SelectNodeSnapDistance), group (printer)
+#: kxstitch.kcfg:332
+#, kde-format
+msgid "The snap distance for element boundary corner nodes"
+msgstr "Piesaistes attālums elementa robežas stūru mezgliem"
+
+#. i18n: ectx: label, entry (Page_SelectNodeSize), group (printer)
+#: kxstitch.kcfg:336
+#, kde-format
+msgid "The snap node size"
+msgstr "Piesaistes mezgla izmērs"
+
+#. i18n: ectx: label, entry (PatternElement_ShowBorder), group (printer)
+#: kxstitch.kcfg:341
+#, kde-format
+msgid "Show a border around the pattern"
+msgstr "Rādīt apmali ap rakstu"
+
+#. i18n: ectx: label, entry (PatternElement_BorderColor), group (printer)
+#. i18n: ectx: label, entry (ImageElement_BorderColor), group (printer)
+#. i18n: ectx: label, entry (KeyElement_BorderColor), group (printer)
+#: kxstitch.kcfg:345 kxstitch.kcfg:386 kxstitch.kcfg:399
+#, kde-format
+msgid "The color of the border"
+msgstr "Apmales krāsa"
+
+#. i18n: ectx: label, entry (PatternElement_BorderThickness), group (printer)
+#. i18n: ectx: label, entry (ImageElement_BorderThickness), group (printer)
+#. i18n: ectx: label, entry (KeyElement_BorderThickness), group (printer)
+#: kxstitch.kcfg:349 kxstitch.kcfg:390 kxstitch.kcfg:403
+#, kde-format
+msgid "The thickness of the border in 1/10 mm"
+msgstr "Apmales biezums 1/10 mm"
+
+#. i18n: ectx: label, entry (PatternElement_MarginLeft), group (printer)
+#. i18n: ectx: label, entry (TextElement_MarginLeft), group (printer)
+#: kxstitch.kcfg:353 kxstitch.kcfg:496
+#, kde-format
+msgid "The left margin"
+msgstr "Kreisā mala"
+
+#. i18n: ectx: label, entry (PatternElement_MarginTop), group (printer)
+#. i18n: ectx: label, entry (TextElement_MarginTop), group (printer)
+#: kxstitch.kcfg:357 kxstitch.kcfg:492
+#, kde-format
+msgid "The top margin"
+msgstr "Augšējā mala"
+
+#. i18n: ectx: label, entry (PatternElement_MarginRight), group (printer)
+#. i18n: ectx: label, entry (TextElement_MarginRight), group (printer)
+#: kxstitch.kcfg:361 kxstitch.kcfg:500
+#, kde-format
+msgid "The right margin"
+msgstr "Labā mala"
+
+#. i18n: ectx: label, entry (PatternElement_MarginBottom), group (printer)
+#. i18n: ectx: label, entry (TextElement_MarginBottom), group (printer)
+#: kxstitch.kcfg:365 kxstitch.kcfg:504
+#, kde-format
+msgid "The bottom margin"
+msgstr "Apakšējā mala"
+
+#. i18n: ectx: label, entry (PatternElement_MinimumCellSize), group (printer)
+#: kxstitch.kcfg:369
+#, kde-format
+msgid "Minimum cell size in mm for template generated printer configurations"
+msgstr ""
+"Minimālais šūnas izmērs mm no veidnes ģenerētām printera konfigurācijām"
+
+#. i18n: ectx: label, entry (PatternElement_MinimumOverflow), group (printer)
+#: kxstitch.kcfg:373
+#, kde-format
+msgid "Minimum number of cells that can be on a page of its own"
+msgstr "Minimālais šūnu skaits, kas var atrasties atsevišķā lappusē"
+
+#. i18n: ectx: label, entry (PatternElement_SelectedAreaColor), group (printer)
+#: kxstitch.kcfg:377
+#, kde-format
+msgid ""
+"The color used to represented already selected areas in existing pattern "
+"elements"
+msgstr "Krāsa, ar ko esošajos raksta elementos attēlo jau atlasītos apgabalus"
+
+#. i18n: ectx: label, entry (ImageElement_ShowBorder), group (printer)
+#: kxstitch.kcfg:382
+#, kde-format
+msgid "Show a border around the image"
+msgstr "Rādīt apmali ap attēlu"
+
+#. i18n: ectx: label, entry (KeyElement_ShowBorder), group (printer)
+#: kxstitch.kcfg:395
+#, kde-format
+msgid "Show a border around the key"
+msgstr "Rādīt apmali ap apzīmējumiem"
+
+#. i18n: ectx: label, entry (KeyElement_FillBackground), group (printer)
+#. i18n: ectx: label, entry (TextElement_FillBackground), group (printer)
+#: kxstitch.kcfg:407 kxstitch.kcfg:480
+#, kde-format
+msgid "Fill the background"
+msgstr "Aizpildīt fonu"
+
+#. i18n: ectx: label, entry (KeyElement_BackgroundColor), group (printer)
+#: kxstitch.kcfg:411
+#, kde-format
+msgid "The color of the background"
+msgstr "Fona krāsa"
+
+#. i18n: ectx: label, entry (KeyElement_BackgroundTransparency), group (printer)
+#: kxstitch.kcfg:415
+#, kde-format
+msgid "Transparency of the background"
+msgstr "Fona caurspīdīgums"
+
+#. i18n: ectx: label, entry (KeyElement_MarginLeft), group (printer)
+#: kxstitch.kcfg:419
+#, kde-format
+msgid "The key element left margin"
+msgstr "Apzīmējumu elementa kreisā mala"
+
+#. i18n: ectx: label, entry (KeyElement_MarginTop), group (printer)
+#: kxstitch.kcfg:423
+#, kde-format
+msgid "The key element top margin"
+msgstr "Apzīmējumu elementa augšējā mala"
+
+#. i18n: ectx: label, entry (KeyElement_MarginRight), group (printer)
+#: kxstitch.kcfg:427
+#, kde-format
+msgid "The key element right margin"
+msgstr "Apzīmējumu elementa labā mala"
+
+#. i18n: ectx: label, entry (KeyElement_MarginBottom), group (printer)
+#: kxstitch.kcfg:431
+#, kde-format
+msgid "The key element bottom margin"
+msgstr "Apzīmējumu elementa apakšējā mala"
+
+#. i18n: ectx: label, entry (KeyElement_SymbolColumn), group (printer)
+#: kxstitch.kcfg:435
+#, kde-format
+msgid "Show the key element symbol column"
+msgstr "Rādīt apzīmējumu elementa simbolu kolonnu"
+
+#. i18n: ectx: label, entry (KeyElement_SymbolColumnColor), group (printer)
+#: kxstitch.kcfg:439
+#, kde-format
+msgid "Show the key element symbol column in color"
+msgstr "Rādīt apzīmējumu elementa simbolu kolonnu krāsās"
+
+#. i18n: ectx: label, entry (KeyElement_FlossNameColumn), group (printer)
+#: kxstitch.kcfg:443
+#, kde-format
+msgid "Show the key element floss name column"
+msgstr "Rādīt apzīmējumu elementa diega nosaukuma kolonnu"
+
+#. i18n: ectx: label, entry (KeyElement_StrandsColumn), group (printer)
+#: kxstitch.kcfg:447
+#, kde-format
+msgid "Show the key element floss strands column"
+msgstr "Rādīt apzīmējumu elementa diega pavedienu kolonnu"
+
+#. i18n: ectx: label, entry (KeyElement_FlossDescriptionColumn), group (printer)
+#: kxstitch.kcfg:451
+#, kde-format
+msgid "Show the key element floss description column"
+msgstr "Rādīt apzīmējumu elementa diega apraksta kolonnu"
+
+#. i18n: ectx: label, entry (KeyElement_StitchesColumn), group (printer)
+#: kxstitch.kcfg:455
+#, kde-format
+msgid "Show the key element stitch count column"
+msgstr "Rādīt apzīmējumu elementa dūrienu skaita kolonnu"
+
+#. i18n: ectx: label, entry (KeyElement_LengthColumn), group (printer)
+#: kxstitch.kcfg:459
+#, kde-format
+msgid "Show the key element floss length column"
+msgstr "Rādīt apzīmējumu elementa diega garuma kolonnu"
+
+#. i18n: ectx: label, entry (KeyElement_SkeinsColumn), group (printer)
+#: kxstitch.kcfg:463
+#, kde-format
+msgid "Show the key element skeins column"
+msgstr "Rādīt apzīmējumu elementa tītu kolonnu"
+
+#. i18n: ectx: label, entry (TextElement_ShowBorder), group (printer)
+#: kxstitch.kcfg:468
+#, kde-format
+msgid "Show the border"
+msgstr "Rādīt apmali"
+
+#. i18n: ectx: label, entry (TextElement_BorderColor), group (printer)
+#. i18n: ectx: property (toolTip), widget (KColorCombo, BorderColor)
+#: kxstitch.kcfg:472 ui/TextElement.ui:184
+#, kde-format
+msgid "The border color"
+msgstr "Apmales krāsa"
+
+#. i18n: ectx: label, entry (TextElement_BorderThickness), group (printer)
+#. i18n: ectx: property (toolTip), widget (QDoubleSpinBox, BorderThickness)
+#: kxstitch.kcfg:476 ui/ImageElement.ui:98 ui/KeyElement.ui:207
+#: ui/TextElement.ui:201
+#, kde-format
+msgid "Thickness of the border in 1/10 mm"
+msgstr "Apmales biezums 1/10 mm"
+
+#. i18n: ectx: label, entry (TextElement_BackgroundColor), group (printer)
+#: kxstitch.kcfg:484
+#, kde-format
+msgid "Color of the background"
+msgstr "Fona krāsa"
+
+#. i18n: ectx: label, entry (TextElement_BackgroundTransparency), group (printer)
+#: kxstitch.kcfg:488
+#, kde-format
+msgid "The transparency value"
+msgstr "Caurspīdīguma vērtība"
+
+#. i18n: ectx: label, entry (TextElement_TextColor), group (printer)
+#: kxstitch.kcfg:508
+#, kde-format
+msgid "The text color"
+msgstr "Teksta krāsa"
+
+#. i18n: ectx: label, entry (RecentDirectories_Patterns), group (recentDirectories)
+#: kxstitch.kcfg:515
+#, kde-format
+msgid "The directory last used to open or save a pattern"
+msgstr "Mape, kas pēdējā izmantota raksta atvēršanai vai saglabāšanai"
+
+#. i18n: ectx: label, entry (RecentDirectories_Images), group (recentDirectories)
+#: kxstitch.kcfg:518
+#, kde-format
+msgid "The directory last used to import or add an image"
+msgstr "Mape, kas pēdējā izmantota attēla importēšanai vai pievienošanai"
+
+#. i18n: ectx: Menu (file)
+#: kxstitchui.rc:5
+#, kde-format
+msgid "&File"
+msgstr "&Datne"
+
+#. i18n: ectx: Menu (fileRemoveBackgroundImage)
+#: kxstitchui.rc:10 src/Commands.cpp:501
+#, kde-format
+msgid "Remove Background Image"
+msgstr "Noņemt fona attēlu"
+
+#. i18n: ectx: Menu (edit)
+#: kxstitchui.rc:14
+#, kde-format
+msgid "&Edit"
+msgstr "&Rediģēt"
+
+#. i18n: ectx: Menu (selectionMasks)
+#: kxstitchui.rc:15
+#, kde-format
+msgid "Selection Masks"
+msgstr "Atlases maskas"
+
+#. i18n: ectx: Menu (mirror)
+#: kxstitchui.rc:23 src/Commands.cpp:1184
+#, kde-format
+msgid "Mirror Selection"
+msgstr "Spoguļot atlasi"
+
+#. i18n: ectx: Menu (rotate)
+#: kxstitchui.rc:27 src/Commands.cpp:1239
+#, kde-format
+msgid "Rotate Selection"
+msgstr "Pagriezt atlasi"
+
+#. i18n: ectx: Menu (settings)
+#: kxstitchui.rc:33
+#, kde-format
+msgid "&Settings"
+msgstr "Ie&statījumi"
+
+#. i18n: ectx: Menu (formatScalesAs)
+#: kxstitchui.rc:35 kxstitchui.rc:141
+#, kde-format
+msgid "Format Scales As"
+msgstr "Skalu formāts"
+
+#. i18n: ectx: Menu (renderStitchesAs)
+#: kxstitchui.rc:41 kxstitchui.rc:147
+#, kde-format
+msgid "Render Stitches As"
+msgstr "Renderēt dūrienus kā"
+
+#. i18n: ectx: Menu (renderBackstitchesAs)
+#: kxstitchui.rc:49 kxstitchui.rc:155
+#, kde-format
+msgid "Render Backstitches As"
+msgstr "Renderēt atpakaļdūrienus kā"
+
+#. i18n: ectx: Menu (renderKnotsAs)
+#: kxstitchui.rc:54 kxstitchui.rc:160
+#, kde-format
+msgid "Render Knots As"
+msgstr "Renderēt mezgliņus kā"
+
+#. i18n: ectx: Menu (view)
+#: kxstitchui.rc:68
+#, kde-format
+msgid "&View"
+msgstr "&Skats"
+
+#. i18n: ectx: Menu (viewShowBackgroundImage)
+#: kxstitchui.rc:74 kxstitchui.rc:174 src/Commands.cpp:482
+#, kde-format
+msgid "Show Background Image"
+msgstr "Rādīt fona attēlu"
+
+#. i18n: ectx: Menu (viewFitBackgroundImage)
+#: kxstitchui.rc:77 kxstitchui.rc:177
+#, kde-format
+msgid "Fit Background Image to Selection"
+msgstr "Ietilpināt fona attēlu atlasē"
+
+#. i18n: ectx: Menu (stitches)
+#: kxstitchui.rc:81
+#, kde-format
+msgid "&Stitches"
+msgstr "Dū&rieni"
+
+#. i18n: ectx: Menu (Tools)
+#: kxstitchui.rc:92
+#, kde-format
+msgid "&Tools"
+msgstr "&Rīki"
+
+#. i18n: ectx: Menu (palette)
+#: kxstitchui.rc:112
+#, kde-format
+msgid "&Palette"
+msgstr "&Palete"
+
+#. i18n: ectx: Menu (library)
+#: kxstitchui.rc:122
+#, kde-format
+msgid "&Library Manager"
+msgstr "&Bibliotēku pārvaldnieks"
+
+#. i18n: ectx: Menu (pattern)
+#: kxstitchui.rc:125
+#, kde-format
+msgid "&Pattern"
+msgstr "R&aksts"
+
+#. i18n: ectx: ToolBar (StitchToolBar)
+#: kxstitchui.rc:194
+#, kde-format
+msgid "Stitch Toolbar"
+msgstr "Dūrienu rīkjosla"
+
+#. i18n: ectx: ToolBar (ToolsToolbar)
+#: kxstitchui.rc:205
+#, kde-format
+msgid "Tools Toolbar"
+msgstr "Rīku rīkjosla"
+
+#. i18n: ectx: ToolBar (ZoomToolbar)
+#: kxstitchui.rc:228
+#, kde-format
+msgid "Zoom Toolbar"
+msgstr "Tālummaiņas rīkjosla"
+
+#: src/BackgroundImage.cpp:122
+#, kde-format
+msgid "Background image version %1"
+msgstr "Fona attēla versija %1"
+
+#: src/BackgroundImages.cpp:101
+#, kde-format
+msgid "Background images version %1"
+msgstr "Fona attēlu versija %1"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, CalibrateFloss)
+#: src/CalibrateFlossDlg.cpp:31 ui/CalibrateFloss.ui:14
+#, kde-format
+msgid "Calibrate Floss"
+msgstr "Kalibrēt diegu"
+
+#: src/CalibrateFlossDlg.cpp:105
+#, kde-format
+msgctxt "%1 is floss name, %2 is floss description"
+msgid "%1-%2 (Modified)"
+msgstr "%1-%2 (mainīts)"
+
+#: src/CalibrateFlossDlg.cpp:105
+#, kde-format
+msgctxt "%1 is floss name, %2 is floss description"
+msgid "%1-%2"
+msgstr "%1-%2"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, FileProperties)
+#: src/Commands.cpp:32 src/FilePropertiesDlg.cpp:29 src/MainWindow.cpp:1163
+#: ui/FileProperties.ui:17
+#, kde-format
+msgid "File Properties"
+msgstr "Datnes īpašības"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ImportImage)
+#: src/Commands.cpp:54 src/MainWindow.cpp:531 src/MainWindow.cpp:1158
+#: ui/ImportImage.ui:14
+#, kde-format
+msgid "Import Image"
+msgstr "Importēt attēlu"
+
+#: src/Commands.cpp:76
+#, kde-format
+msgid "Paint Stitches"
+msgstr "Krāsot dūrienus"
+
+#: src/Commands.cpp:96
+#, kde-format
+msgid "Paint Knots"
+msgstr "Krāsot mezgliņus"
+
+#: src/Commands.cpp:116
+#, kde-format
+msgid "Draw Line"
+msgstr "Zīmēt līniju"
+
+#: src/Commands.cpp:136
+#, kde-format
+msgid "Erase Stitches"
+msgstr "Dzēst dūrienus"
+
+#: src/Commands.cpp:156 src/MainWindow.cpp:1373
+#, kde-format
+msgid "Draw Rectangle"
+msgstr "Zīmēt taisnstūri"
+
+#: src/Commands.cpp:176 src/MainWindow.cpp:1383
+#, kde-format
+msgid "Fill Rectangle"
+msgstr "Aizpildīt taisnstūri"
+
+#: src/Commands.cpp:196 src/MainWindow.cpp:1393
+#, kde-format
+msgid "Draw Ellipse"
+msgstr "Zīmēt elipsi"
+
+#: src/Commands.cpp:216 src/MainWindow.cpp:1403
+#, kde-format
+msgid "Fill Ellipse"
+msgstr "Aizpildīt elipsi"
+
+#: src/Commands.cpp:236 src/MainWindow.cpp:1413
+#, kde-format
+msgid "Fill Polygon"
+msgstr "Aizpildīt daudzstūri"
+
+#: src/Commands.cpp:256
+#, kde-format
+msgid "Add Stitch"
+msgstr "Pievienot dūrienu"
+
+#: src/Commands.cpp:292
+#, kde-format
+msgid "Delete Stitches"
+msgstr "Dzēst dūrienus"
+
+#: src/Commands.cpp:325
+#, kde-format
+msgid "Add Backstitch"
+msgstr "Pievienot atpakaļdūrienu"
+
+#: src/Commands.cpp:348
+#, kde-format
+msgid "Delete Backstitch"
+msgstr "Dzēst atpakaļdūrienu"
+
+#: src/Commands.cpp:378
+#, kde-format
+msgid "Add Knot"
+msgstr "Pievienot mezgliņu"
+
+#: src/Commands.cpp:396
+#, kde-format
+msgid "Delete Knots"
+msgstr "Dzēst mezgliņus"
+
+#: src/Commands.cpp:421
+#, kde-format
+msgid "Set Property"
+msgstr "Iestatīt īpašību"
+
+#: src/Commands.cpp:440
+#, kde-format
+msgid "Add Background Image"
+msgstr "Pievienot fona attēlu"
+
+#: src/Commands.cpp:462
+#, kde-format
+msgid "Fit Background to Selection"
+msgstr "Ietilpināt fonu atlasē"
+
+#. i18n: ectx: property (text), widget (QPushButton, ClearUnused)
+#: src/Commands.cpp:600 ui/PaletteManager.ui:289
+#, kde-format
+msgid "Clear Unused Flosses"
+msgstr "Notīrīt neizmantotos diegus"
+
+#: src/Commands.cpp:618
+#, kde-format
+msgid "Resize Document"
+msgstr "Mainīt dokumenta izmēru"
+
+#: src/Commands.cpp:645
+#, kde-format
+msgid "Crop to Pattern"
+msgstr "Apgriezt līdz rakstam"
+
+#: src/Commands.cpp:672
+#, kde-format
+msgid "Crop to Selection"
+msgstr "Apgriezt līdz atlasei"
+
+#: src/Commands.cpp:709 src/MainWindow.cpp:1537
+#, kde-format
+msgid "Insert Columns"
+msgstr "Ievietot kolonnas"
+
+#: src/Commands.cpp:752 src/MainWindow.cpp:1531
+#, kde-format
+msgid "Insert Rows"
+msgstr "Ievietot rindas"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ExtendPattern)
+#: src/Commands.cpp:795 src/ExtendPatternDlg.cpp:21 ui/ExtendPattern.ui:14
+#, kde-format
+msgid "Extend Pattern"
+msgstr "Paplašināt rakstu"
+
+#: src/Commands.cpp:837 src/MainWindow.cpp:1513
+#, kde-format
+msgid "Center Pattern"
+msgstr "Centrēt rakstu"
+
+#: src/Commands.cpp:868
+#, kde-format
+msgid "Update Palette"
+msgstr "Atjaunināt paleti"
+
+#: src/Commands.cpp:891
+#, kde-format
+msgid "Change Floss Scheme"
+msgstr "Mainīt diegu sēriju"
+
+#: src/Commands.cpp:952
+#, kde-format
+msgid "Replace Color"
+msgstr "Aizstāt krāsu"
+
+#: src/Commands.cpp:1052 src/MainWindow.cpp:1496
+#, kde-format
+msgid "Swap Colors"
+msgstr "Samainīt krāsas"
+
+#: src/Commands.cpp:1073
+#, kde-format
+msgid "Update Printer Configuration"
+msgstr "Atjaunināt printera konfigurāciju"
+
+#: src/Commands.cpp:1097
+#, kde-format
+msgid "Cut"
+msgstr "Izgriezt"
+
+#: src/Commands.cpp:1283 src/Editor.cpp:1989 src/MainWindow.cpp:1433
+#, kde-format
+msgid "Alphabet"
+msgstr "Alfabēts"
+
+#: src/Commands.cpp:1329
+#, kde-format
+msgid "Configure KXStitch"
+msgstr "Konfigurēt KXStitch"
+
+#: src/ConfigurationDialogs.cpp:34
+#, kde-format
+msgid "Default (Centimeters)"
+msgstr "Noklusējums (centimetri)"
+
+#: src/ConfigurationDialogs.cpp:34
+#, kde-format
+msgid "Default (Inches)"
+msgstr "Noklusējums (collas)"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Editor_ClothCountUnits)
+#: src/ConfigurationDialogs.cpp:35 ui/PatternConfigPage.ui:164
+#, kde-format
+msgid "Default"
+msgstr "Noklusējums"
+
+#: src/ConfigurationDialogs.cpp:234 src/ConfigurationDialogs.cpp:237
+#: src/FilePropertiesDlg.cpp:305 src/FilePropertiesDlg.cpp:306
+#: src/ImportImageDlg.cpp:531 src/ImportImageDlg.cpp:532
+#, kde-format
+msgctxt "Per inch measurements"
+msgid "/in"
+msgstr "/collā"
+
+#: src/ConfigurationDialogs.cpp:243 src/ConfigurationDialogs.cpp:246
+#: src/FilePropertiesDlg.cpp:298 src/FilePropertiesDlg.cpp:299
+#: src/ImportImageDlg.cpp:524 src/ImportImageDlg.cpp:525
+#, kde-format
+msgctxt "Per centimeter measurements"
+msgid "/cm"
+msgstr "/cm"
+
+#: src/Document.cpp:132 src/MainWindow.cpp:319 src/MainWindow.cpp:392
+#: src/MainWindow.cpp:530 src/SymbolLibrary.cpp:95
+#, kde-format
+msgid "Untitled"
+msgstr "Bez nosaukuma"
+
+#: src/Document.cpp:255 src/Document.cpp:289
+#, kde-format
+msgid "KXStitch version %1"
+msgstr "KXStitch versija %1"
+
+#: src/Document.cpp:485 src/Document.cpp:782 src/Document.cpp:1094
+#, kde-format
+msgid "The floss scheme DMC was not found"
+msgstr "Diegu sērija DMC nav atrasta"
+
+#: src/Document.cpp:533 src/Document.cpp:828 src/Document.cpp:1142
+#, kde-format
+msgid "Invalid data read."
+msgstr "Nolasīti nederīgi dati."
+
+#: src/Document.cpp:633 src/Document.cpp:928 src/Document.cpp:1242
+#: src/Document.cpp:1258 src/Document.cpp:1420 src/Document.cpp:1576
+#: src/Document.cpp:1748 src/Document.cpp:1939 src/Document.cpp:2130
+#: src/Document.cpp:2310 src/SymbolLibrary.cpp:343
+#, kde-format
+msgid "Stream error"
+msgstr "Plūsmas kļūda"
+
+#: src/Document.cpp:1361 src/Document.cpp:1514 src/Document.cpp:1675
+#: src/Document.cpp:1866 src/Document.cpp:2059 src/Document.cpp:2239
+#, kde-format
+msgid "The floss scheme %1 was not found"
+msgstr "Diegu sērija %1 nav atrasta"
+
+#: src/Document.cpp:1377 src/Document.cpp:1533 src/Document.cpp:1694
+#: src/Document.cpp:1885 src/Document.cpp:2080 src/Document.cpp:2260
+#, kde-format
+msgid "The floss name %1 was not found"
+msgstr "Diega nosaukums %1 nav atrasts"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, UnitsFormat)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Document_UnitsFormat)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Editor_FormatScalesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Renderer_RenderStitchesAs)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_KeyElement_StitchesColumn)
+#. i18n: ectx: property (text), widget (QCheckBox, StitchesColumn)
+#. i18n: ectx: property (text), item, widget (KComboBox, RenderStitchesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, FormatScalesAs)
+#: src/Document.cpp:1808 src/Document.cpp:2001 src/Element.cpp:473
+#: src/Element.cpp:508 src/ImportImageDlg.cpp:205 src/MainWindow.cpp:1555
+#: ui/EditorConfigPage.ui:72 ui/EditorConfigPage.ui:304 ui/FileProperties.ui:82
+#: ui/KeyElement.ui:417 ui/PatternConfigPage.ui:86 ui/PatternElement.ui:81
+#: ui/PatternElement.ui:200 ui/PrinterConfigPage.ui:882
+#, kde-format
+msgid "Stitches"
+msgstr "Dūrieni"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Editor_ClothCountUnits)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Editor_FormatScalesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, FormatScalesAs)
+#: src/Document.cpp:1812 src/Document.cpp:2005 ui/EditorConfigPage.ui:82
+#: ui/PatternConfigPage.ui:159 ui/PatternElement.ui:210
+#, kde-format
+msgid "CM"
+msgstr "CM"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, UnitsFormat)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Document_UnitsFormat)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Editor_ClothCountUnits)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Editor_FormatScalesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, FormatScalesAs)
+#: src/Document.cpp:1816 src/Document.cpp:2009 src/ImportImageDlg.cpp:211
+#: src/MainWindow.cpp:1569 ui/EditorConfigPage.ui:77 ui/FileProperties.ui:87
+#: ui/PatternConfigPage.ui:91 ui/PatternConfigPage.ui:154
+#: ui/PatternElement.ui:205
+#, kde-format
+msgid "Inches"
+msgstr "Collas"
+
+#: src/DocumentFloss.cpp:167
+#, kde-format
+msgid "Document floss version %1"
+msgstr "Dokumenta diegu versija %1"
+
+#: src/DocumentPalette.cpp:384
+#, kde-format
+msgid "Palette version %1"
+msgstr "Paletes versija %1"
+
+#: src/DocumentPalette.cpp:389
+#, kde-format
+msgid "Failed reading palette"
+msgstr "Neizdevās nolasīt paleti"
+
+#: src/DocumentPalette.cpp:414
+#, kde-format
+msgid ""
+"There are insufficient symbols available in the symbol library for this "
+"pattern. An extra %1 are required."
+msgstr ""
+"Simbolu bibliotēkā nav pietiekami daudz simbolu šim rakstam. Papildus vajag: "
+"%1."
+
+#: src/DocumentPalette.cpp:416
+#, kde-format
+msgid "Canceled: Insufficient symbols available"
+msgstr "Atcelts: nepietiek pieejamu simbolu"
+
+#: src/DocumentPalette.cpp:433
+#, kde-format
+msgid ""
+"The following floss color has had its symbol\n"
+"replaced because it did not exist in the symbol library.\n"
+"\n"
+msgid_plural ""
+"The following floss colors have had their symbols\n"
+"replaced because they did not exist in the symbol library.\n"
+"\n"
+msgstr[0] ""
+"Šī diega krāsas simbols tika aizstāts,\n"
+"jo tā nebija simbolu bibliotēkā.\n"
+"\n"
+msgstr[1] ""
+"Šo diegu krāsu simboli tika aizstāti,\n"
+"jo to nebija simbolu bibliotēkā.\n"
+"\n"
+msgstr[2] ""
+"Šo diegu krāsu simboli tika aizstāti,\n"
+"jo to nebija simbolu bibliotēkā.\n"
+"\n"
+
+#: src/DocumentPalette.cpp:442
+#, kde-format
+msgid ""
+"The following floss color has had an empty symbol assigned.\n"
+"\n"
+msgid_plural ""
+"The following floss colors have had an empty symbol assigned.\n"
+"\n"
+msgstr[0] ""
+"Šai diega krāsai piešķirts tukšs simbols.\n"
+"\n"
+msgstr[1] ""
+"Šīm diegu krāsām piešķirti tukši simboli.\n"
+"\n"
+msgstr[2] ""
+"Šīm diegu krāsām piešķirti tukši simboli.\n"
+"\n"
+
+#: src/DocumentPalette.cpp:451
+#, kde-format
+msgid ""
+"\n"
+"You may want to check this is suitable."
+msgid_plural ""
+"\n"
+"You may want to check these are suitable."
+msgstr[0] ""
+"\n"
+"Ieteicams pārbaudīt, vai tas ir piemērots."
+msgstr[1] ""
+"\n"
+"Ieteicams pārbaudīt, vai tie ir piemēroti."
+msgstr[2] ""
+"\n"
+"Ieteicams pārbaudīt, vai tie ir piemēroti."
+
+#: src/Editor.cpp:790
+#, kde-format
+msgid "Drag"
+msgstr "Vilkt"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_7)
+#: src/Editor.cpp:841 src/Editor.cpp:1968 src/MainWindow.cpp:1423
+#: ui/PrinterConfigPage.ui:384
+#, kde-format
+msgid "Text"
+msgstr "Teksts"
+
+#: src/Editor.cpp:936
+#, kde-format
+msgid "Add Character"
+msgstr "Pievienot rakstzīmi"
+
+#: src/Editor.cpp:985 src/Editor.cpp:2143 src/LibraryManagerDlg.cpp:115
+#: src/LibraryManagerDlg.cpp:134
+#, kde-format
+msgid "Paste"
+msgstr "Ielīmēt"
+
+#. i18n: ectx: property (text), widget (QCheckBox, SymbolColumn)
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: src/Element.cpp:469 src/Element.cpp:492 ui/KeyElement.ui:377
+#: ui/PaletteManager.ui:176 ui/PaletteManager.ui:245
+#, kde-format
+msgid "Symbol"
+msgstr "Simbols"
+
+#: src/Element.cpp:470 src/Element.cpp:496
+#, kde-format
+msgctxt "The name of the floss"
+msgid "Name"
+msgstr "Nosaukums"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_KeyElement_StrandsColumn)
+#. i18n: ectx: property (text), widget (QCheckBox, StrandsColumn)
+#: src/Element.cpp:471 src/Element.cpp:500 ui/KeyElement.ui:403
+#: ui/PrinterConfigPage.ui:872
+#, kde-format
+msgid "Strands"
+msgstr "Pavedieni"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: src/Element.cpp:472 src/Element.cpp:504 ui/NewFloss.ui:44
+#, kde-format
+msgid "Description"
+msgstr "Apraksts"
+
+#: src/Element.cpp:474 src/Element.cpp:513
+#, kde-format
+msgid "Length(m)"
+msgstr "Garums (m)"
+
+#: src/Element.cpp:475 src/Element.cpp:519
+#, kde-format
+msgid "Skeins (8m)"
+msgstr "Tīti (8 m)"
+
+#: src/Element.cpp:488
+#, kde-format
+msgctxt "%1 is a scheme name"
+msgid "%1 Flosses"
+msgstr "%1 diegi"
+
+#: src/Exceptions.cpp:60
+#, kde-format
+msgid "Tried to read past the end of the data"
+msgstr "Mēģināja lasīt aiz datu beigām"
+
+#: src/Exceptions.cpp:62
+#, kde-format
+msgid "Tried to read corrupted data"
+msgstr "Mēģināja lasīt bojātus datus"
+
+#: src/Exceptions.cpp:64 src/Exceptions.cpp:99
+#, kde-format
+msgid "Undefined status message status %1"
+msgstr "Nedefinēts statusa ziņojuma statuss %1"
+
+#: src/Exceptions.cpp:96
+#, kde-format
+msgid "Failed to write to the device"
+msgstr "Neizdevās rakstīt ierīcē"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ImageElement)
+#: src/ImageElementDlg.cpp:29 ui/ImageElement.ui:14
+#, kde-format
+msgid "Image Element Properties"
+msgstr "Attēla elementa īpašības"
+
+#: src/ImportImageDlg.cpp:84
+#, kde-format
+msgid "Import Image - Image Size %1 x %2 pixels"
+msgstr "Importēt attēlu — attēla izmērs %1 x %2 pikseļi"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, UnitsFormat)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Document_UnitsFormat)
+#: src/ImportImageDlg.cpp:217 src/MainWindow.cpp:1562 ui/FileProperties.ui:92
+#: ui/PatternConfigPage.ui:96
+#, kde-format
+msgid "Centimeters"
+msgstr "Centimetri"
+
+#: src/ImportImageDlg.cpp:230 src/ImportImageDlg.cpp:236
+#, kde-format
+msgctxt "%1 width, %2 height and %3 units"
+msgid "%1 x %2 %3"
+msgstr "%1 x %2 %3"
+
+#: src/ImportImageDlg.cpp:385
+#, kde-format
+msgid "Rendering preview"
+msgstr "Renderē priekšskatījumu"
+
+#: src/ImportImageDlg.cpp:385 src/MainWindow.cpp:622
+#, kde-format
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: src/ImportImageDlg.cpp:614
+#, kde-format
+msgid "Colors limited to %1 due to the number of symbols available"
+msgstr "Krāsu skaits ierobežots līdz %1 pieejamo simbolu skaita dēļ"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, KeyElement)
+#: src/KeyElementDlg.cpp:24 ui/KeyElement.ui:14
+#, kde-format
+msgid "Key Element Properties"
+msgstr "Apzīmējumu elementa īpašības"
+
+#: src/LibraryFile.cpp:112
+#, kde-format
+msgid "Loading Library %1"
+msgstr "Ielādē bibliotēku %1"
+
+#: src/LibraryFile.cpp:150
+#, kde-format
+msgid ""
+"Failed to read a pattern from the library %1.\n"
+"%2"
+msgstr ""
+"Neizdevās nolasīt rakstu no bibliotēkas %1.\n"
+"%2"
+
+#: src/LibraryFile.cpp:151
+#, kde-format
+msgid "Failed to read library."
+msgstr "Neizdevās nolasīt bibliotēku."
+
+#: src/LibraryFile.cpp:185
+#, kde-format
+msgid ""
+"The file %1\n"
+"could not be opened for reading.\n"
+"%2"
+msgstr ""
+"Datni %1\n"
+"neizdevās atvērt lasīšanai.\n"
+"%2"
+
+#: src/LibraryFile.cpp:185 src/LibraryFile.cpp:209
+#, kde-format
+msgid "Error opening file"
+msgstr "Kļūda, atverot datni"
+
+#: src/LibraryFile.cpp:209
+#, kde-format
+msgid ""
+"The file %1\n"
+"could not be opened for writing.\n"
+"%2"
+msgstr ""
+"Datni %1\n"
+"neizdevās atvērt rakstīšanai.\n"
+"%2"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, LibraryFilePaths)
+#: src/LibraryFilePathsDlg.cpp:21 ui/LibraryFilePaths.ui:14
+#, kde-format
+msgid "Library File Paths"
+msgstr "Bibliotēku datņu ceļi"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, LibraryManager)
+#: src/LibraryManagerDlg.cpp:37 ui/LibraryManager.ui:14
+#, kde-format
+msgid "Library Manager"
+msgstr "Bibliotēku pārvaldnieks"
+
+#: src/LibraryManagerDlg.cpp:62
+#, kde-format
+msgid ""
+"The Library Manager can be used to store\n"
+"reusable patterns for insertion into\n"
+"new patterns.\n"
+"\n"
+"There are no library categories defined.\n"
+"Click the Help button for information on creating\n"
+"and populating libraries."
+msgstr ""
+"Bibliotēku pārvaldniekā var glabāt\n"
+"atkārtoti izmantojamus rakstus ievietošanai\n"
+"jaunos rakstos.\n"
+"\n"
+"Nav definēta neviena bibliotēkas kategorija.\n"
+"Informāciju par bibliotēku veidošanu un\n"
+"papildināšanu skatiet, noklikšķinot uz „Palīdzība“."
+
+#: src/LibraryManagerDlg.cpp:66
+#, kde-format
+msgid "Select a library to show the associated patterns."
+msgstr "Izvēlieties bibliotēku, lai redzētu tās rakstus."
+
+#: src/LibraryManagerDlg.cpp:68
+#, kde-format
+msgid ""
+"There are no patterns defined\n"
+"for this library.\n"
+"\n"
+"Click the Help button for information\n"
+"on creating and populating libraries."
+msgstr ""
+"Šai bibliotēkai nav definēts\n"
+"neviens raksts.\n"
+"\n"
+"Informāciju par bibliotēku veidošanu\n"
+"un papildināšanu skatiet, noklikšķinot uz „Palīdzība“."
+
+#: src/LibraryManagerDlg.cpp:108
+#, kde-format
+msgid "New Category"
+msgstr "Jauna kategorija"
+
+#: src/LibraryManagerDlg.cpp:111
+#, kde-format
+msgid "Add to Export List"
+msgstr "Pievienot eksportēšanas sarakstam"
+
+#: src/LibraryManagerDlg.cpp:112 src/LibraryManagerDlg.cpp:127
+#, kde-format
+msgid "Properties..."
+msgstr "Īpašības..."
+
+#. i18n("Add to Export List"), this, SLOT(addPatternToExportList()));
+#. i18n("Copy"), this, SLOT(copyToClipboard()));
+#: src/LibraryManagerDlg.cpp:130
+#, kde-format
+msgid "Delete"
+msgstr "Dzēst"
+
+#: src/LibraryManagerDlg.cpp:173
+#, kde-format
+msgid "Create Category"
+msgstr "Izveidot kategoriju"
+
+#: src/LibraryManagerDlg.cpp:173
+#, kde-format
+msgid "Category Name"
+msgstr "Kategorijas nosaukums"
+
+#: src/LibraryManagerDlg.cpp:193
+#, kde-format
+msgid "This category already exists."
+msgstr "Šī kategorija jau eksistē."
+
+#: src/LibraryManagerDlg.cpp:193
+#, kde-format
+msgid "Category Exists"
+msgstr "Kategorija eksistē"
+
+#: src/LibraryManagerDlg.cpp:282
+#, kde-format
+msgid "Delete this pattern."
+msgstr "Dzēst šo rakstu."
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, LibraryPatternProperties)
+#: src/LibraryPatternPropertiesDlg.cpp:30 ui/LibraryPatternProperties.ui:14
+#, kde-format
+msgid "Library Pattern Properties"
+msgstr "Bibliotēkas raksta īpašības"
+
+#: src/LibraryTreeWidget.cpp:70
+#, kde-format
+msgid "existing library"
+msgstr "esoša bibliotēka"
+
+#: src/Main.cpp:90
+#, kde-format
+msgid "kxstitch"
+msgstr "kxstitch"
+
+#: src/Main.cpp:92
+#, kde-format
+msgid "A cross stitch pattern creator."
+msgstr "Krustdūrienu rakstu veidotājs."
+
+#: src/Main.cpp:94
+#, kde-format
+msgid "(c) 2010-2019 Stephen Allewell"
+msgstr "(c) 2010-2019 Stephen Allewell"
+
+#: src/Main.cpp:100
+#, kde-format
+msgid "Project Lead"
+msgstr "Projekta vadītājs"
+
+#: src/Main.cpp:101
+#, kde-format
+msgid "Bug fixes, application icons"
+msgstr "Kļūdu labojumi, lietotnes ikonas"
+
+#: src/Main.cpp:102
+#, kde-format
+msgid "Man page"
+msgstr "Rokasgrāmatas lapa"
+
+#: src/Main.cpp:103
+#, kde-format
+msgid "Bug fixes, improvements"
+msgstr "Kļūdu labojumi, uzlabojumi"
+
+#: src/Main.cpp:104
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#: src/Main.cpp:104
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: src/Main.cpp:111
+#, kde-format
+msgid "Document to open."
+msgstr "Atveramais dokuments."
+
+#: src/MainWindow.cpp:75
+#, kde-format
+msgid "Images (*.bmp *.gif *.jpg *.png *.pbm *.pgm *.ppm *.xbm *.xpm *.svg)"
+msgstr "Attēli (*.bmp *.gif *.jpg *.png *.pbm *.pgm *.ppm *.xbm *.xpm *.svg)"
+
+#: src/MainWindow.cpp:268
+#, kde-format
+msgid "Save changes to document?"
+msgstr "Saglabāt dokumenta izmaiņas?"
+
+#: src/MainWindow.cpp:277
+#, kde-format
+msgid "Unable to save the file"
+msgstr "Neizdevās saglabāt datni"
+
+#: src/MainWindow.cpp:311
+#, kde-format
+msgid "Open file"
+msgstr "Atvērt datni"
+
+#: src/MainWindow.cpp:313
+#, kde-format
+msgid "KXStitch Patterns (*.kxs);;PC Stitch Patterns (*.pat);;All Files (*)"
+msgstr "KXStitch raksti (*.kxs);;PC Stitch raksti (*.pat);;Visas datnes (*)"
+
+#: src/MainWindow.cpp:354
+#, kde-format
+msgid "The file does not appear to be a recognized cross stitch file."
+msgstr "Šī datne neizskatās pēc atpazīstamas krustdūrienu datnes."
+
+#: src/MainWindow.cpp:357
+#, kde-format
+msgid ""
+"This version of the file is not supported.\n"
+"%1"
+msgstr ""
+"Šī datnes versija netiek atbalstīta.\n"
+"%1"
+
+#: src/MainWindow.cpp:359
+#, kde-format
+msgid ""
+"Failed to read the file.\n"
+"%1."
+msgstr ""
+"Neizdevās nolasīt datni.\n"
+"%1."
+
+#: src/MainWindow.cpp:410
+#, kde-format
+msgid ""
+"Failed to save the file.\n"
+"%1"
+msgstr ""
+"Neizdevās saglabāt datni.\n"
+"%1"
+
+#: src/MainWindow.cpp:414
+#, kde-format
+msgid ""
+"Failed to open the file.\n"
+"%1"
+msgstr ""
+"Neizdevās atvērt datni.\n"
+"%1"
+
+#: src/MainWindow.cpp:421
+#, kde-format
+msgid "Save As..."
+msgstr "Saglabāt kā..."
+
+#: src/MainWindow.cpp:421
+#, kde-format
+msgid "Cross Stitch Patterns (*.kxs)"
+msgstr "Krustdūrienu raksti (*.kxs)"
+
+#: src/MainWindow.cpp:436
+#, kde-format
+msgid "Revert changes to document?"
+msgstr "Atsaukt dokumenta izmaiņas?"
+
+#: src/MainWindow.cpp:436
+#, kde-format
+msgctxt "@action:button"
+msgid "Revert"
+msgstr "Atjaunot"
+
+#: src/MainWindow.cpp:569
+#, kde-format
+msgid ""
+"Failed to load the image file.\n"
+"%1"
+msgstr ""
+"Neizdevās ielādēt attēla datni.\n"
+"%1"
+
+#: src/MainWindow.cpp:576
+#, kde-format
+msgid ""
+"No symbol libraries were found. Please install a symbol library before "
+"importing images."
+msgstr ""
+"Nav atrasta neviena simbolu bibliotēka. Pirms attēlu importēšanas, lūdzu, "
+"instalējiet simbolu bibliotēku."
+
+#: src/MainWindow.cpp:622
+#, kde-format
+msgid "Converting to stitches"
+msgstr "Pārvērš dūrienos"
+
+#: src/MainWindow.cpp:780
+#, kde-format
+msgid "Background Image"
+msgstr "Fona attēls"
+
+#: src/MainWindow.cpp:831
+#, kde-format
+msgid "Undo %1"
+msgstr "Atsaukt %1"
+
+#: src/MainWindow.cpp:836
+#, kde-format
+msgid "Redo %1"
+msgstr "Atkārtot %1"
+
+#: src/MainWindow.cpp:975
+#, kde-format
+msgctxt "The Editor config page"
+msgid "Editor"
+msgstr "Redaktors"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: src/MainWindow.cpp:977 ui/FileProperties.ui:27
+#, kde-format
+msgid "Pattern"
+msgstr "Raksts"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#. i18n: ectx: property (title), widget (QGroupBox, PaletteProperties)
+#: src/MainWindow.cpp:979 src/MainWindow.cpp:1798 ui/FileProperties.ui:33
+#: ui/ImportImage.ui:42 ui/PaletteConfigPage.ui:20
+#, kde-format
+msgid "Palette"
+msgstr "Palete"
+
+#: src/MainWindow.cpp:980
+#, kde-format
+msgid "Import"
+msgstr "Importēšana"
+
+#: src/MainWindow.cpp:981
+#, kde-format
+msgid "Library"
+msgstr "Bibliotēka"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PrinterConfigPage)
+#: src/MainWindow.cpp:983 ui/PrinterConfigPage.ui:14
+#, kde-format
+msgid "Printer Configuration"
+msgstr "Printera konfigurācija"
+
+#: src/MainWindow.cpp:1151
+#, kde-format
+msgid "Print Setup..."
+msgstr "Drukas iestatīšana..."
+
+#: src/MainWindow.cpp:1168
+#, kde-format
+msgid "Add Background Image..."
+msgstr "Pievienot fona attēlu..."
+
+#: src/MainWindow.cpp:1185
+#, kde-format
+msgid "Mirror/Rotate makes copies"
+msgstr "Spoguļošana/pagriešana veido kopijas"
+
+#: src/MainWindow.cpp:1191
+#, kde-format
+msgid "Horizontally"
+msgstr "Horizontāli"
+
+#: src/MainWindow.cpp:1198
+#, kde-format
+msgid "Vertically"
+msgstr "Vertikāli"
+
+#: src/MainWindow.cpp:1205
+#, kde-format
+msgid "90 Degrees"
+msgstr "90 grādi"
+
+#: src/MainWindow.cpp:1212
+#, kde-format
+msgid "180 Degrees"
+msgstr "180 grādi"
+
+#: src/MainWindow.cpp:1219
+#, kde-format
+msgid "270 Degrees"
+msgstr "270 grādi"
+
+#: src/MainWindow.cpp:1227
+#, kde-format
+msgid "Stitch Mask"
+msgstr "Dūrienu maska"
+
+#: src/MainWindow.cpp:1233
+#, kde-format
+msgid "Color Mask"
+msgstr "Krāsu maska"
+
+#: src/MainWindow.cpp:1239
+#, kde-format
+msgid "Exclude Backstitches"
+msgstr "Izslēgt atpakaļdūrienus"
+
+#: src/MainWindow.cpp:1245
+#, kde-format
+msgid "Exclude Knots"
+msgstr "Izslēgt mezgliņus"
+
+#: src/MainWindow.cpp:1269
+#, kde-format
+msgid "Quarter Stitch"
+msgstr "Ceturtdaļdūriens"
+
+#: src/MainWindow.cpp:1279
+#, kde-format
+msgid "Half Stitch"
+msgstr "Pusdūriens"
+
+#: src/MainWindow.cpp:1289
+#, kde-format
+msgid "3 Quarter Stitch"
+msgstr "Trīs ceturtdaļu dūriens"
+
+#: src/MainWindow.cpp:1299
+#, kde-format
+msgid "Full Stitch"
+msgstr "Pilns dūriens"
+
+#: src/MainWindow.cpp:1309
+#, kde-format
+msgid "Small Half Stitch"
+msgstr "Mazs pusdūriens"
+
+#: src/MainWindow.cpp:1319
+#, kde-format
+msgid "Small Full Stitch"
+msgstr "Mazs pilns dūriens"
+
+#: src/MainWindow.cpp:1329
+#, kde-format
+msgid "French Knot"
+msgstr "Franču mezgliņš"
+
+#: src/MainWindow.cpp:1343
+#, kde-format
+msgid "Paint"
+msgstr "Krāsot"
+
+#: src/MainWindow.cpp:1353
+#, kde-format
+msgid "Draw"
+msgstr "Zīmēt"
+
+#: src/MainWindow.cpp:1363
+#, kde-format
+msgid "Erase"
+msgstr "Dzēst"
+
+#: src/MainWindow.cpp:1443
+#, kde-format
+msgctxt "Select an area of the pattern"
+msgid "Select"
+msgstr "Atlasīt"
+
+#: src/MainWindow.cpp:1453
+#, kde-format
+msgid "Backstitch"
+msgstr "Atpakaļdūriens"
+
+#: src/MainWindow.cpp:1463
+#, kde-format
+msgid "Color Picker"
+msgstr "Krāsu pipete"
+
+#: src/MainWindow.cpp:1474
+#, kde-format
+msgid "Palette Manager..."
+msgstr "Paletes pārvaldnieks..."
+
+#: src/MainWindow.cpp:1480
+#, kde-format
+msgid "Show Symbols"
+msgstr "Rādīt simbolus"
+
+#: src/MainWindow.cpp:1486
+#, kde-format
+msgid "Clear Unused"
+msgstr "Notīrīt neizmantotos"
+
+#: src/MainWindow.cpp:1491
+#, kde-format
+msgid "Calibrate Scheme..."
+msgstr "Kalibrēt sēriju..."
+
+#: src/MainWindow.cpp:1501
+#, kde-format
+msgid "Replace Colors"
+msgstr "Aizstāt krāsas"
+
+#: src/MainWindow.cpp:1507
+#, kde-format
+msgid "Extend Pattern..."
+msgstr "Paplašināt rakstu..."
+
+#: src/MainWindow.cpp:1519
+#, kde-format
+msgid "Crop Canvas to Pattern"
+msgstr "Apgriezt audeklu līdz rakstam"
+
+#: src/MainWindow.cpp:1524
+#, kde-format
+msgid "Crop Canvas to Selection"
+msgstr "Apgriezt audeklu līdz atlasei"
+
+#: src/MainWindow.cpp:1544
+#, kde-format
+msgid "Library Manager..."
+msgstr "Bibliotēku pārvaldnieks..."
+
+#: src/MainWindow.cpp:1580
+#, kde-format
+msgid "Regular Stitches"
+msgstr "Parasti dūrieni"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Renderer_RenderBackstitchesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, RenderStitchesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, RenderBackstitchesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, RenderKnotsAs)
+#: src/MainWindow.cpp:1590 src/MainWindow.cpp:1640 src/MainWindow.cpp:1681
+#: ui/EditorConfigPage.ui:345 ui/PatternElement.ui:86 ui/PatternElement.ui:132
+#: ui/PatternElement.ui:168
+#, kde-format
+msgid "Black & White Symbols"
+msgstr "Melnbalti simboli"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Renderer_RenderStitchesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Renderer_RenderKnotsAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, RenderStitchesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, RenderKnotsAs)
+#: src/MainWindow.cpp:1599 src/MainWindow.cpp:1672 ui/EditorConfigPage.ui:314
+#: ui/EditorConfigPage.ui:371 ui/PatternElement.ui:91 ui/PatternElement.ui:163
+#, kde-format
+msgid "Color Symbols"
+msgstr "Krāsaini simboli"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Renderer_RenderStitchesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Renderer_RenderKnotsAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, RenderStitchesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, RenderKnotsAs)
+#: src/MainWindow.cpp:1608 src/MainWindow.cpp:1653 ui/EditorConfigPage.ui:319
+#: ui/EditorConfigPage.ui:361 ui/PatternElement.ui:96 ui/PatternElement.ui:158
+#, kde-format
+msgid "Color Blocks"
+msgstr "Krāsu bloki"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, RenderStitchesAs)
+#: src/MainWindow.cpp:1617 src/MainWindow.cpp:1663 ui/PatternElement.ui:101
+#, kde-format
+msgid "Color Blocks & Symbols"
+msgstr "Krāsu bloki un simboli"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Renderer_RenderBackstitchesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, RenderBackstitchesAs)
+#: src/MainWindow.cpp:1630 ui/EditorConfigPage.ui:340 ui/PatternElement.ui:127
+#, kde-format
+msgid "Color Lines"
+msgstr "Krāsu līnijas"
+
+#: src/MainWindow.cpp:1690
+#, kde-format
+msgid "Color Highlight"
+msgstr "Krāsu izcelšana"
+
+#: src/MainWindow.cpp:1696
+#, kde-format
+msgid "Show Center"
+msgstr "Rādīt centru"
+
+#: src/MainWindow.cpp:1702
+#, kde-format
+msgid "Show Stitches"
+msgstr "Rādīt dūrienus"
+
+#: src/MainWindow.cpp:1708
+#, kde-format
+msgid "Show Backstitches"
+msgstr "Rādīt atpakaļdūrienus"
+
+#: src/MainWindow.cpp:1714
+#, kde-format
+msgid "Show French Knots"
+msgstr "Rādīt franču mezgliņus"
+
+#: src/MainWindow.cpp:1720
+#, kde-format
+msgid "Show Grid"
+msgstr "Rādīt režģi"
+
+#: src/MainWindow.cpp:1726
+#, kde-format
+msgid "Show Background Images"
+msgstr "Rādīt fona attēlus"
+
+#: src/MainWindow.cpp:1785
+#, kde-format
+msgid "Preview"
+msgstr "Priekšskatījums"
+
+#: src/MainWindow.cpp:1807
+#, kde-format
+msgid "History"
+msgstr "Vēsture"
+
+#: src/MainWindow.cpp:1815
+#, kde-format
+msgid "Imported Image"
+msgstr "Importētais attēls"
+
+#. i18n: ectx: property (text), widget (QPushButton, NewFloss)
+#: src/NewFlossDlg.cpp:27 ui/PaletteManager.ui:282
+#, kde-format
+msgid "New Floss"
+msgstr "Jauns diegs"
+
+#: src/NewFlossDlg.cpp:76 src/PrintSetupDlg.cpp:457
+#, kde-format
+msgid "Overwrite"
+msgstr "Pārrakstīt"
+
+#: src/NewFlossDlg.cpp:76
+#, kde-format
+msgid ""
+"The floss name %1 is already used.\n"
+"Overwrite with the description and color selected."
+msgstr ""
+"Diega nosaukums %1 jau ir izmantots.\n"
+"Pārrakstīt ar izvēlēto aprakstu un krāsu."
+
+#: src/NewFlossDlg.cpp:76
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Overwrite"
+msgstr "Nepārrakstīt"
+
+#: src/Page.cpp:217
+#, kde-format
+msgid "Page version %1"
+msgstr "Lappuses versija %1"
+
+#: src/Page.cpp:257
+#, kde-format
+msgid "Invalid element type"
+msgstr "Nederīgs elementa tips"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PageProperties)
+#: src/PagePropertiesDlg.cpp:25 ui/PageProperties.ui:14
+#, kde-format
+msgid "Page Properties"
+msgstr "Lappuses īpašības"
+
+#: src/Palette.cpp:132
+#, kde-format
+msgctxt ""
+"%1 is the number of stitches of a particular floss, %2 is the floss name and "
+"%3 the floss description"
+msgid ""
+"%2 %3\n"
+"%1 Stitch"
+msgid_plural ""
+"%2 %3\n"
+"%1 Stitches"
+msgstr[0] ""
+"%2 %3\n"
+"%1 dūriens"
+msgstr[1] ""
+"%2 %3\n"
+"%1 dūrieni"
+msgstr[2] ""
+"%2 %3\n"
+"%1 dūrienu"
+
+#: src/Palette.cpp:144
+#, kde-format
+msgid ""
+"There are no flosses in the palette.\n"
+"Add them with the Palette Manager\n"
+"which will then enable the drawing tools."
+msgstr ""
+"Paletē nav neviena diega.\n"
+"Pievienojiet tos ar paletes pārvaldnieku,\n"
+"tad būs pieejami zīmēšanas rīki."
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PaletteManager)
+#: src/PaletteManagerDlg.cpp:51 ui/PaletteManager.ui:14
+#, kde-format
+msgid "Palette Manager"
+msgstr "Paletes pārvaldnieks"
+
+#: src/PaletteManagerDlg.cpp:154
+#, kde-format
+msgid "There are no more symbols available."
+msgstr "Vairs nav pieejamu simbolu."
+
+#: src/PaletteManagerDlg.cpp:195
+#, kde-format
+msgid ""
+"The selected symbol library does not have enough symbols for the flosses in "
+"the palette."
+msgstr ""
+"Izvēlētajā simbolu bibliotēkā nav pietiekami daudz simbolu paletes diegiem."
+
+#: src/Pattern.cpp:284
+#, kde-format
+msgid "Pattern version %1"
+msgstr "Raksta versija %1"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PatternElement)
+#: src/PatternElementDlg.cpp:28 ui/PatternElement.ui:14
+#, kde-format
+msgid "Pattern Element Properties"
+msgstr "Raksta elementa īpašības"
+
+#: src/PrinterConfiguration.cpp:121
+#, kde-format
+msgid "Printer configuration %1"
+msgstr "Printera konfigurācija %1"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PrintSetup)
+#: src/PrintSetupDlg.cpp:52 ui/PrintSetup.ui:20
+#, kde-format
+msgid "Print Setup"
+msgstr "Drukas iestatīšana"
+
+#: src/PrintSetupDlg.cpp:311
+#, kde-format
+msgid "Properties"
+msgstr "Īpašības"
+
+#: src/PrintSetupDlg.cpp:315
+#, kde-format
+msgid "Delete Element"
+msgstr "Dzēst elementu"
+
+#: src/PrintSetupDlg.cpp:448
+#, kde-format
+msgid "Page %1 of %2"
+msgstr "Lappuse %1 no %2"
+
+#: src/PrintSetupDlg.cpp:457
+#, kde-format
+msgid "Overwrite the current configuration?"
+msgstr "Pārrakstīt pašreizējo konfigurāciju?"
+
+#: src/PrintSetupDlg.cpp:521
+#, kde-format
+msgctxt ""
+"Do not translate elements in ${...} which are substituted by properties"
+msgid ""
+"Created by ${author}\n"
+"(C) ${copyright}\n"
+"\n"
+"Pattern Size: ${width.stitches} x ${height.stitches}\n"
+"Flosses from the ${scheme} range."
+msgstr ""
+"Izveidoja ${author}\n"
+"(C) ${copyright}\n"
+"\n"
+"Raksta izmērs: ${width.stitches} x ${height.stitches}\n"
+"Diegi no sērijas ${scheme}."
+
+#: src/PrintSetupDlg.cpp:527 src/PrintSetupDlg.cpp:592
+#: src/PrintSetupDlg.cpp:614
+#, kde-format
+msgctxt ""
+"Do not translate elements in ${...} which are substituted by properties"
+msgid "Page ${page}"
+msgstr "Lappuse ${page}"
+
+#: src/SchemeManager.cpp:129
+#, kde-format
+msgid "Cannot open file: %1"
+msgstr "Nevar atvērt datni: %1"
+
+#: src/SchemeManager.cpp:129 src/SchemeManager.cpp:136
+#: src/SchemeManager.cpp:145 src/SchemeManager.cpp:153
+#: src/SchemeManager.cpp:161 src/SchemeManager.cpp:216
+#, kde-format
+msgid "Error"
+msgstr "Kļūda"
+
+#: src/SchemeManager.cpp:136
+#, kde-format
+msgid "Cannot set DomDocument content from file: %1"
+msgstr "Nevar iestatīt DomDocument saturu no datnes: %1"
+
+#: src/SchemeManager.cpp:145
+#, kde-format
+msgid "Error creating instance of a FlossScheme for scheme: %1"
+msgstr "Kļūda, veidojot FlossScheme instanci sērijai: %1"
+
+#: src/SchemeManager.cpp:153
+#, kde-format
+msgid "File %1 does not appear to be a floss scheme"
+msgstr "Datne %1 neizskatās pēc diegu sērijas"
+
+#: src/SchemeManager.cpp:161
+#, kde-format
+msgid "Multiple title elements found in file: %1"
+msgstr "Datnē atrasti vairāki virsraksta elementi: %1"
+
+#: src/SchemeManager.cpp:216
+#, kde-format
+msgid "Malformed XML in file: %1"
+msgstr "Datnē ir nepareizi veidots XML: %1"
+
+#: src/SchemeManager.cpp:239 src/SchemeManager.cpp:248
+#, kde-format
+msgid ""
+"Unable to locate a writable directory\n"
+"to store the scheme."
+msgstr ""
+"Neizdevās atrast rakstāmu mapi\n"
+"sērijas glabāšanai."
+
+#: src/Stitch.cpp:66
+#, kde-format
+msgid "Stitch version %1"
+msgstr "Dūriena versija %1"
+
+#: src/Stitch.cpp:327
+#, kde-format
+msgid "Stitch queue version %1"
+msgstr "Dūrienu rindas versija %1"
+
+#: src/Stitch.cpp:407
+#, kde-format
+msgid "Backstitch version %1"
+msgstr "Atpakaļdūriena versija %1"
+
+#: src/Stitch.cpp:467
+#, kde-format
+msgid "Knot version %1"
+msgstr "Mezgliņa versija %1"
+
+#: src/StitchData.cpp:1121
+#, kde-format
+msgid "Stitch data version %1"
+msgstr "Dūrienu datu versija %1"
+
+#: src/StitchData.cpp:1126
+#, kde-format
+msgid "Failed reading stitch data"
+msgstr "Neizdevās nolasīt dūrienu datus"
+
+#: src/Symbol.cpp:300
+#, kde-format
+msgid "Symbol version %1"
+msgstr "Simbola versija %1"
+
+#: src/SymbolLibrary.cpp:365
+#, kde-format
+msgid "Symbol file version %1"
+msgstr "Simbolu datnes versija %1"
+
+#: src/SymbolListWidget.cpp:126
+#, kde-format
+msgctxt "A symbol that has been used"
+msgid "Used"
+msgstr "Izmantots"
+
+#: src/SymbolManager.cpp:172
+#, kde-format
+msgid "This does not appear to be a valid symbol file"
+msgstr "Šī neizskatās pēc derīgas simbolu datnes"
+
+#: src/SymbolManager.cpp:187
+#, kde-format
+msgid "Failed to open the file %1"
+msgstr "Neizdevās atvērt datni %1"
+
+#: src/SymbolSelectorDlg.cpp:46
+#, kde-format
+msgid "Symbol Selector"
+msgstr "Simbolu atlasītājs"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, TextElement)
+#: src/TextElementDlg.cpp:29 ui/TextElement.ui:14
+#, kde-format
+msgid "Text Element Properties"
+msgstr "Teksta elementa īpašības"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, TextTool)
+#: src/TextToolDlg.cpp:26 ui/TextTool.ui:17
+#, kde-format
+msgid "Text Tool"
+msgstr "Teksta rīks"
+
+#. i18n: ectx: property (text), widget (QLabel, TextLabel1)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/CalibrateFloss.ui:20 ui/NewFloss.ui:20
+#, kde-format
+msgid "Scheme"
+msgstr "Sērija"
+
+#. i18n: ectx: property (text), widget (QLabel, SelectedColorName)
+#: ui/CalibrateFloss.ui:60
+#, kde-format
+msgid "Currently selected color"
+msgstr "Pašlaik izvēlētā krāsa"
+
+#. i18n: ectx: property (text), widget (QLabel, TextLabel4)
+#: ui/CalibrateFloss.ui:102
+#, kde-format
+msgctxt "Green value of color"
+msgid "Green"
+msgstr "Zaļa"
+
+#. i18n: ectx: property (text), widget (QLabel, TextLabel3)
+#: ui/CalibrateFloss.ui:112
+#, kde-format
+msgctxt "Red value of color"
+msgid "Red"
+msgstr "Sarkana"
+
+#. i18n: ectx: property (text), widget (QLabel, TextLabel5)
+#: ui/CalibrateFloss.ui:132
+#, kde-format
+msgctxt "Blue value of color"
+msgid "Blue"
+msgstr "Zila"
+
+#. i18n: ectx: property (text), widget (QPushButton, ResetColor)
+#: ui/CalibrateFloss.ui:158
+#, kde-format
+msgid "Reset Color"
+msgstr "Atiestatīt krāsu"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, EditorConfigPage)
+#: ui/EditorConfigPage.ui:14
+#, kde-format
+msgid "Editor Configuration"
+msgstr "Redaktora konfigurācija"
+
+#. i18n: ectx: attribute (title), widget (QWidget, EditorGridTab)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: ui/EditorConfigPage.ui:24 ui/PageProperties.ui:170
+#, kde-format
+msgid "Grid"
+msgstr "Režģis"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: ui/EditorConfigPage.ui:30
+#, kde-format
+msgid "Horizontal scale height"
+msgstr "Horizontālās skalas augstums"
+
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#: ui/EditorConfigPage.ui:47
+#, kde-format
+msgid "Vertical scale width"
+msgstr "Vertikālās skalas platums"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/EditorConfigPage.ui:64
+#, kde-format
+msgid "Format scales as"
+msgstr "Skalu formāts"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/EditorConfigPage.ui:90
+#, kde-format
+msgid "Thick line width"
+msgstr "Biezās līnijas platums"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: ui/EditorConfigPage.ui:104
+#, kde-format
+msgid "Thick line color"
+msgstr "Biezās līnijas krāsa"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/EditorConfigPage.ui:114
+#, kde-format
+msgid "Thin line width"
+msgstr "Plānās līnijas platums"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: ui/EditorConfigPage.ui:128
+#, kde-format
+msgid "Thin line color"
+msgstr "Plānās līnijas krāsa"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: ui/EditorConfigPage.ui:138
+#, kde-format
+msgid "Horizontal cell group"
+msgstr "Horizontālā šūnu grupa"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: ui/EditorConfigPage.ui:158
+#, kde-format
+msgid "Vertical cell group"
+msgstr "Vertikālā šūnu grupa"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ui/EditorConfigPage.ui:178
+#, kde-format
+msgid "Minimum zoom factor"
+msgstr "Minimālais tālummaiņas koeficients"
+
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#: ui/EditorConfigPage.ui:198
+#, kde-format
+msgid "Maximum zoom factor"
+msgstr "Maksimālais tālummaiņas koeficients"
+
+#. i18n: ectx: property (text), widget (QLabel, label_12)
+#: ui/EditorConfigPage.ui:218
+#, kde-format
+msgid "Default zoom factor"
+msgstr "Noklusējuma tālummaiņas koeficients"
+
+#. i18n: ectx: attribute (title), widget (QWidget, EditorRendererTab)
+#: ui/EditorConfigPage.ui:239
+#, kde-format
+msgid "Renderer"
+msgstr "Renderētājs"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Renderer_RenderGrid)
+#. i18n: ectx: property (text), widget (QCheckBox, ShowGrid)
+#: ui/EditorConfigPage.ui:245 ui/PageProperties.ui:179 ui/PatternElement.ui:218
+#, kde-format
+msgid "Show grid"
+msgstr "Rādīt režģi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Renderer_RenderBackgroundImages)
+#: ui/EditorConfigPage.ui:252
+#, kde-format
+msgid "Show background images"
+msgstr "Rādīt fona attēlus"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Renderer_RenderStitches)
+#. i18n: ectx: property (text), widget (QCheckBox, ShowStitches)
+#: ui/EditorConfigPage.ui:259 ui/PatternElement.ui:63
+#, kde-format
+msgid "Show stitches"
+msgstr "Rādīt dūrienus"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Renderer_RenderStitchHints)
+#: ui/EditorConfigPage.ui:266
+#, kde-format
+msgid "Show stitch hints"
+msgstr "Rādīt dūrienu norādes"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Renderer_RenderBackstitches)
+#. i18n: ectx: property (text), widget (QCheckBox, ShowBackstitches)
+#: ui/EditorConfigPage.ui:273 ui/PatternElement.ui:109
+#, kde-format
+msgid "Show backstitches"
+msgstr "Rādīt atpakaļdūrienus"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Renderer_RenderFrenchKnots)
+#. i18n: ectx: property (text), widget (QCheckBox, ShowKnots)
+#: ui/EditorConfigPage.ui:280 ui/PatternElement.ui:140
+#, kde-format
+msgid "Show knots"
+msgstr "Rādīt mezgliņus"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Renderer_ColorHilight)
+#: ui/EditorConfigPage.ui:287
+#, kde-format
+msgid "Color highlight"
+msgstr "Krāsu izcelšana"
+
+#. i18n: ectx: property (text), widget (QLabel, label_13)
+#: ui/EditorConfigPage.ui:296
+#, kde-format
+msgid "Render stitches as"
+msgstr "Renderēt dūrienus kā"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Renderer_RenderStitchesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Renderer_RenderKnotsAs)
+#: ui/EditorConfigPage.ui:309 ui/EditorConfigPage.ui:376
+#, kde-format
+msgid "Black and White Symbols"
+msgstr "Melnbalti simboli"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Renderer_RenderStitchesAs)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_Renderer_RenderKnotsAs)
+#: ui/EditorConfigPage.ui:324 ui/EditorConfigPage.ui:366
+#, kde-format
+msgid "Color Blocks and Symbols"
+msgstr "Krāsu bloki un simboli"
+
+#. i18n: ectx: property (text), widget (QLabel, label_14)
+#: ui/EditorConfigPage.ui:332
+#, kde-format
+msgid "Render backstitches as"
+msgstr "Renderēt atpakaļdūrienus kā"
+
+#. i18n: ectx: property (text), widget (QLabel, label_15)
+#: ui/EditorConfigPage.ui:353
+#, kde-format
+msgid "Render knots as"
+msgstr "Renderēt mezgliņus kā"
+
+#. i18n: ectx: attribute (title), widget (QWidget, EditorToolsTab)
+#: ui/EditorConfigPage.ui:387
+#, kde-format
+msgid "Tools"
+msgstr "Rīki"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ToolShapes_UseFractionals)
+#: ui/EditorConfigPage.ui:396
+#, kde-format
+msgid "Tool Fractionals"
+msgstr "Rīku daļējie dūrieni"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Tool_MakesCopies)
+#: ui/EditorConfigPage.ui:403
+#, kde-format
+msgid "Mirror / Rotate makes copies"
+msgstr "Spoguļošana / pagriešana veido kopijas"
+
+#. i18n: ectx: property (text), widget (QLabel, label_16)
+#: ui/EditorConfigPage.ui:412
+#, kde-format
+msgid "Text tool font"
+msgstr "Teksta rīka fonts"
+
+#. i18n: ectx: property (text), widget (QLabel, label_17)
+#: ui/EditorConfigPage.ui:422
+#, kde-format
+msgid "Font size"
+msgstr "Fonta izmērs"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/FileProperties.ui:41 ui/ImportImage.ui:48
+#: ui/LibraryPatternProperties.ui:41 ui/PaletteConfigPage.ui:26
+#, kde-format
+msgid "Floss scheme"
+msgstr "Diegu sērija"
+
+#. i18n: ectx: property (title), widget (QGroupBox, PatternSize)
+#: ui/FileProperties.ui:63 ui/PatternConfigPage.ui:20
+#, kde-format
+msgid "Pattern Size"
+msgstr "Raksta izmērs"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/FileProperties.ui:74 ui/PatternConfigPage.ui:32
+#: ui/PatternConfigPage.ui:127
+#, kde-format
+msgid "Units"
+msgstr "Mērvienības"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/FileProperties.ui:100 ui/LibraryPatternProperties.ui:55
+#: ui/PatternConfigPage.ui:39
+#, kde-format
+msgid "Width"
+msgstr "Platums"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ui/FileProperties.ui:123 ui/LibraryPatternProperties.ui:69
+#: ui/PatternConfigPage.ui:62
+#, kde-format
+msgid "Height"
+msgstr "Augstums"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: ui/FileProperties.ui:164 ui/PatternConfigPage.ui:113
+#, kde-format
+msgid "Cloth Count"
+msgstr "Auduma blīvums"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: ui/FileProperties.ui:172 ui/PatternConfigPage.ui:143
+#, kde-format
+msgctxt "Horizontal cloth count value"
+msgid "Horizontal"
+msgstr "Horizontāli"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: ui/FileProperties.ui:198 ui/PatternConfigPage.ui:178
+#, kde-format
+msgctxt "Vertical cloth count value"
+msgid "Vertical"
+msgstr "Vertikāli"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: ui/FileProperties.ui:279
+#, kde-format
+msgctxt "The document title"
+msgid "Title"
+msgstr "Nosaukums"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: ui/FileProperties.ui:292
+#, kde-format
+msgid "Author"
+msgstr "Autors"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: ui/FileProperties.ui:305
+#, kde-format
+msgid "Copyright"
+msgstr "Autortiesības"
+
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#: ui/FileProperties.ui:318
+#, kde-format
+msgid "Fabric"
+msgstr "Audums"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: ui/FileProperties.ui:338
+#, kde-format
+msgid "Instructions"
+msgstr "Norādījumi"
+
+#. i18n: ectx: property (toolTip), widget (QScrollArea, PreviewFrame)
+#: ui/ImageElement.ui:32 ui/PatternElement.ui:32
+#, kde-format
+msgid ""
+"<html><head/><body>Click and drag to select the area of the pattern to be "
+"displayed.<br />Grayed out areas have already been selected on this or other "
+"pages.</body></html>"
+msgstr ""
+"<html><head/><body>Noklikšķiniet un velciet, lai atlasītu rādāmo raksta "
+"apgabalu.<br />Pelēkotie apgabali jau ir atlasīti šajā vai citās lappusēs.</"
+"body></html>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_8)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: ui/ImageElement.ui:61 ui/KeyElement.ui:168 ui/PrinterConfigPage.ui:466
+#: ui/PrinterConfigPage.ui:636 ui/TextElement.ui:158
+#, kde-format
+msgid "Border"
+msgstr "Apmale"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_TextElement_ShowBorder)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_KeyElement_ShowBorder)
+#. i18n: ectx: property (text), widget (QCheckBox, ShowBorder)
+#: ui/ImageElement.ui:67 ui/KeyElement.ui:174 ui/PrinterConfigPage.ui:472
+#: ui/PrinterConfigPage.ui:642 ui/TextElement.ui:167
+#, kde-format
+msgid "Show border"
+msgstr "Rādīt apmali"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ui/ImageElement.ui:74 ui/KeyElement.ui:183 ui/KeyElement.ui:255
+#: ui/TextElement.ui:174 ui/TextElement.ui:245
+#, kde-format
+msgctxt "Label for color value"
+msgid "Color"
+msgstr "Krāsa"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/ImageElement.ui:88 ui/KeyElement.ui:197 ui/TextElement.ui:191
+#, kde-format
+msgid "Line thickness"
+msgstr "Līnijas biezums"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Page_MarginLeft)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Page_MarginRight)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Page_MarginTop)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Page_MarginBottom)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_PatternElement_MarginLeft)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_PatternElement_MarginRight)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_PatternElement_MarginTop)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_PatternElement_MarginBottom)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_TextElement_BorderThickness)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_TextElement_MarginLeft)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_TextElement_MarginRight)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_TextElement_MarginTop)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_TextElement_MarginBottom)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_KeyElement_BorderThickness)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_KeyElement_MarginLeft)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_KeyElement_MarginRight)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_KeyElement_MarginTop)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_KeyElement_MarginBottom)
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, BorderThickness)
+#. i18n: ectx: property (suffix), widget (QSpinBox, MarginTop)
+#. i18n: ectx: property (suffix), widget (QSpinBox, MarginLeft)
+#. i18n: ectx: property (suffix), widget (QSpinBox, MarginRight)
+#. i18n: ectx: property (suffix), widget (QSpinBox, MarginBottom)
+#. i18n: ectx: property (suffix), widget (QSpinBox, GridSize)
+#: ui/ImageElement.ui:101 ui/KeyElement.ui:55 ui/KeyElement.ui:84
+#: ui/KeyElement.ui:113 ui/KeyElement.ui:142 ui/KeyElement.ui:213
+#: ui/PageProperties.ui:45 ui/PageProperties.ui:77 ui/PageProperties.ui:109
+#: ui/PageProperties.ui:141 ui/PageProperties.ui:205
+#: ui/PrinterConfigPage.ui:102 ui/PrinterConfigPage.ui:122
+#: ui/PrinterConfigPage.ui:142 ui/PrinterConfigPage.ui:162
+#: ui/PrinterConfigPage.ui:215 ui/PrinterConfigPage.ui:235
+#: ui/PrinterConfigPage.ui:255 ui/PrinterConfigPage.ui:275
+#: ui/PrinterConfigPage.ui:511 ui/PrinterConfigPage.ui:544
+#: ui/PrinterConfigPage.ui:564 ui/PrinterConfigPage.ui:584
+#: ui/PrinterConfigPage.ui:604 ui/PrinterConfigPage.ui:681
+#: ui/PrinterConfigPage.ui:767 ui/PrinterConfigPage.ui:787
+#: ui/PrinterConfigPage.ui:807 ui/PrinterConfigPage.ui:827 ui/TextElement.ui:45
+#: ui/TextElement.ui:74 ui/TextElement.ui:103 ui/TextElement.ui:132
+#: ui/TextElement.ui:204
+#, kde-format
+msgid "mm"
+msgstr "mm"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ImportConfigPage)
+#: ui/ImportConfigPage.ui:14
+#, kde-format
+msgid "Import Configuration"
+msgstr "Importēšanas konfigurācija"
+
+#. i18n: ectx: property (text), widget (QCheckBox, UseMaximumColors)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Import_UseMaximumColors)
+#: ui/ImportConfigPage.ui:20 ui/ImportImage.ui:71
+#, kde-format
+msgid "Maximum colors"
+msgstr "Maksimālais krāsu skaits"
+
+#. i18n: ectx: property (text), widget (QCheckBox, UseFractionals)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Import_UseFractionals)
+#: ui/ImportConfigPage.ui:40 ui/ImportImage.ui:325
+#, kde-format
+msgid "Use fractionals"
+msgstr "Izmantot daļējus dūrienus"
+
+#. i18n: ectx: property (text), widget (QCheckBox, IgnoreColor)
+#: ui/ImportImage.ui:118
+#, kde-format
+msgid "Ignore color"
+msgstr "Ignorēt krāsu"
+
+#. i18n: ectx: property (text), widget (QCheckBox, SetAsDefault)
+#: ui/ImportImage.ui:165
+#, kde-format
+msgid "Set as default"
+msgstr "Iestatīt kā noklusējumu"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: ui/ImportImage.ui:185 ui/TextTool.ui:38
+#, kde-format
+msgid "Size"
+msgstr "Izmērs"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/ImportImage.ui:191
+#, kde-format
+msgid "Horizontal cloth count"
+msgstr "Auduma blīvums horizontāli"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/ImportImage.ui:254
+#, kde-format
+msgid "Vertical cloth count"
+msgstr "Auduma blīvums vertikāli"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: ui/ImportImage.ui:283
+#, kde-format
+msgid "Pattern scale"
+msgstr "Raksta mērogs"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, PatternScale)
+#: ui/ImportImage.ui:302
+#, no-c-format, kde-format
+msgid "%"
+msgstr "%"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ui/ImportImage.ui:315
+#, kde-format
+msgid "Pattern size"
+msgstr "Raksta izmērs"
+
+#. i18n: ectx: property (text), widget (QCheckBox, CropEnabled)
+#: ui/ImportImage.ui:339
+#, kde-format
+msgid "Crop image"
+msgstr "Apgriezt attēlu"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
+#. i18n: ectx: attribute (title), widget (QWidget, KeyElementTab)
+#: ui/KeyElement.ui:24 ui/PrinterConfigPage.ui:630
+#, kde-format
+msgid "Key Element"
+msgstr "Apzīmējumu elements"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
+#: ui/KeyElement.ui:30 ui/PageProperties.ui:20 ui/PrinterConfigPage.ui:81
+#: ui/PrinterConfigPage.ui:194 ui/PrinterConfigPage.ui:523
+#: ui/PrinterConfigPage.ui:746 ui/TextElement.ui:20
+#, kde-format
+msgid "Margins"
+msgstr "Malas"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, MarginTop)
+#: ui/KeyElement.ui:49 ui/PageProperties.ui:39
+#, kde-format
+msgid "Top margin in mm"
+msgstr "Augšējā mala mm"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, MarginLeft)
+#: ui/KeyElement.ui:78 ui/PageProperties.ui:71
+#, kde-format
+msgid "Left margin in mm"
+msgstr "Kreisā mala mm"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, MarginRight)
+#: ui/KeyElement.ui:107 ui/PageProperties.ui:103
+#, kde-format
+msgid "Right margin in mm"
+msgstr "Labā mala mm"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, MarginBottom)
+#: ui/KeyElement.ui:136 ui/PageProperties.ui:135
+#, kde-format
+msgid "Bottom margin in mm"
+msgstr "Apakšējā mala mm"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: ui/KeyElement.ui:240 ui/TextElement.ui:229
+#, kde-format
+msgctxt "Groupbox title for background properties"
+msgid "Background"
+msgstr "Fons"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_TextElement_FillBackground)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_KeyElement_FillBackground)
+#. i18n: ectx: property (text), widget (QCheckBox, FillBackground)
+#: ui/KeyElement.ui:246 ui/PrinterConfigPage.ui:456 ui/PrinterConfigPage.ui:699
+#: ui/TextElement.ui:238
+#, kde-format
+msgid "Fill background"
+msgstr "Aizpildīt fonu"
+
+#. i18n: ectx: property (text), widget (QLabel, label_22)
+#. i18n: ectx: property (text), widget (QLabel, label_26)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: ui/KeyElement.ui:269 ui/PrinterConfigPage.ui:436 ui/PrinterConfigPage.ui:723
+#: ui/TextElement.ui:262
+#, kde-format
+msgid "Transparency"
+msgstr "Caurspīdīgums"
+
+#. i18n: ectx: attribute (title), widget (QWidget, ElementContentTab)
+#: ui/KeyElement.ui:295
+#, kde-format
+msgid "Element Content"
+msgstr "Elementa saturs"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: ui/KeyElement.ui:301 ui/TextTool.ui:25
+#, kde-format
+msgid "Font"
+msgstr "Fonts"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_6)
+#: ui/KeyElement.ui:313
+#, kde-format
+msgid "Key Elements"
+msgstr "Apzīmējumu elementi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/KeyElement.ui:321
+#, kde-format
+msgid "First element"
+msgstr "Pirmais elements"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, IndexStart)
+#: ui/KeyElement.ui:328
+#, kde-format
+msgid "The first line of the key to display"
+msgstr "Pirmā rādāmā apzīmējumu rinda"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: ui/KeyElement.ui:341
+#, kde-format
+msgid "No. elements"
+msgstr "Elementu skaits"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, IndexCount)
+#: ui/KeyElement.ui:348
+#, kde-format
+msgid "The number of key elements to display (0 for all)"
+msgstr "Rādāmo apzīmējumu elementu skaits (0 — visi)"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: ui/KeyElement.ui:369
+#, kde-format
+msgid "Columns"
+msgstr "Kolonnas"
+
+#. i18n: ectx: property (text), widget (QCheckBox, SymbolColumnColor)
+#: ui/KeyElement.ui:387
+#, kde-format
+msgid "Color"
+msgstr "Krāsa"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_KeyElement_FlossNameColumn)
+#. i18n: ectx: property (text), widget (QCheckBox, FlossNameColumn)
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/KeyElement.ui:396 ui/NewFloss.ui:34 ui/PrinterConfigPage.ui:855
+#, kde-format
+msgid "Floss name"
+msgstr "Diega nosaukums"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_KeyElement_FlossDescriptionColumn)
+#. i18n: ectx: property (text), widget (QCheckBox, FlossDescriptionColumn)
+#: ui/KeyElement.ui:410 ui/PrinterConfigPage.ui:865
+#, kde-format
+msgid "Floss description"
+msgstr "Diega apraksts"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_KeyElement_LengthColumn)
+#. i18n: ectx: property (text), widget (QCheckBox, LengthColumn)
+#: ui/KeyElement.ui:424 ui/PrinterConfigPage.ui:889
+#, kde-format
+msgid "Length"
+msgstr "Garums"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_KeyElement_SkeinsColumn)
+#. i18n: ectx: property (text), widget (QCheckBox, SkeinsColumn)
+#: ui/KeyElement.ui:431 ui/PrinterConfigPage.ui:896
+#, kde-format
+msgid "Skeins"
+msgstr "Tīti"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, LibraryConfigPage)
+#: ui/LibraryConfigPage.ui:14
+#, kde-format
+msgid "Library Configuration"
+msgstr "Bibliotēku konfigurācija"
+
+#. i18n: ectx: property (text), widget (LibraryTreeWidget, LibraryTree)
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: ui/LibraryConfigPage.ui:24 ui/LibraryManager.ui:37
+#, kde-format
+msgid "Libraries"
+msgstr "Bibliotēkas"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/LibraryConfigPage.ui:30
+#, kde-format
+msgid "Icon default size"
+msgstr "Ikonu noklusējuma izmērs"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: ui/LibraryConfigPage.ui:41
+#, kde-format
+msgid "Alphabets"
+msgstr "Alfabēti"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Alphabet_UseCapsLock)
+#: ui/LibraryConfigPage.ui:47
+#, kde-format
+msgid "Use caps lock"
+msgstr "Izmantot Caps Lock"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Alphabet_WordWrap)
+#: ui/LibraryConfigPage.ui:54
+#, kde-format
+msgid "Word wrap"
+msgstr "Vārdu pārnešana"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/LibraryConfigPage.ui:63
+#, kde-format
+msgid "Default space width"
+msgstr "Noklusējuma atstarpes platums"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/LibraryConfigPage.ui:73
+#, kde-format
+msgid "Line spacing"
+msgstr "Rindstarpa"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ui/LibraryConfigPage.ui:83
+#, kde-format
+msgid "Extend pattern width"
+msgstr "Paplašināt raksta platumu"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: ui/LibraryConfigPage.ui:93
+#, kde-format
+msgid "Extend pattern height"
+msgstr "Paplašināt raksta augstumu"
+
+#. i18n: ectx: property (text), widget (QLabel, CatagoryName)
+#: ui/LibraryFilePaths.ui:23
+#, kde-format
+msgid "Paths"
+msgstr "Ceļi"
+
+#. i18n: ectx: property (toolTip), widget (QSlider, IconSizeSlider)
+#: ui/LibraryManager.ui:91
+#, kde-format
+msgid "Icon size"
+msgstr "Ikonu izmērs"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: ui/LibraryPatternProperties.ui:83
+#, kde-format
+msgid "Baseline"
+msgstr "Bāzes līnija"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: ui/LibraryPatternProperties.ui:100
+#, kde-format
+msgid "Associated character"
+msgstr "Saistītā rakstzīme"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, NewFloss)
+#: ui/NewFloss.ui:14
+#, kde-format
+msgid "Create New Floss"
+msgstr "Izveidot jaunu diegu"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ui/NewFloss.ui:57
+#, kde-format
+msgctxt "Color chooser"
+msgid "Color"
+msgstr "Krāsa"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/PageProperties.ui:192
+#, kde-format
+msgctxt "The horizontal axis"
+msgid "Size"
+msgstr "Izmērs"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, GridSize)
+#: ui/PageProperties.ui:202
+#, kde-format
+msgid "Grid X spacing in mm"
+msgstr "Režģa X atstarpe mm"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PaletteConfigPage)
+#: ui/PaletteConfigPage.ui:14
+#, kde-format
+msgid "Palette Configuration"
+msgstr "Paletes konfigurācija"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Palette_ShowSymbols)
+#: ui/PaletteConfigPage.ui:43
+#, kde-format
+msgid "Show symbols"
+msgstr "Rādīt simbolus"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/PaletteConfigPage.ui:50
+#, kde-format
+msgid "Symbol library"
+msgstr "Simbolu bibliotēka"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/PaletteConfigPage.ui:60
+#, kde-format
+msgid "Default stitch strands"
+msgstr "Noklusējuma dūrienu pavedieni"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/PaletteConfigPage.ui:67
+#, kde-format
+msgid "Default backstitch strands"
+msgstr "Noklusējuma atpakaļdūrienu pavedieni"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, BackstitchSymbol)
+#: ui/PaletteManager.ui:24
+#, kde-format
+msgctxt "A solid line"
+msgid "Solid"
+msgstr "Nepārtraukta"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, BackstitchSymbol)
+#: ui/PaletteManager.ui:29
+#, kde-format
+msgctxt "A dashed line"
+msgid "Dashed"
+msgstr "Svītrota"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, BackstitchSymbol)
+#: ui/PaletteManager.ui:34
+#, kde-format
+msgctxt "A dotted line"
+msgid "Dotted"
+msgstr "Punktēta"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, BackstitchSymbol)
+#: ui/PaletteManager.ui:39
+#, kde-format
+msgid "Dash Dotted"
+msgstr "Svītra-punkts"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, BackstitchSymbol)
+#: ui/PaletteManager.ui:44
+#, kde-format
+msgid "Dash Dash Dotted"
+msgstr "Svītra-svītra-punkts"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: ui/PaletteManager.ui:52
+#, kde-format
+msgid "Symbol Library"
+msgstr "Simbolu bibliotēka"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: ui/PaletteManager.ui:59
+#, kde-format
+msgid "&Search:"
+msgstr "&Meklēt:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ui/PaletteManager.ui:217
+#, kde-format
+msgid "Backstitch strands"
+msgstr "Atpakaļdūrienu pavedieni"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/PaletteManager.ui:226
+#, kde-format
+msgid "Current palette"
+msgstr "Pašreizējā palete"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/PaletteManager.ui:238
+#, kde-format
+msgid "Stitch strands"
+msgstr "Dūrienu pavedieni"
+
+#. i18n: ectx: property (text), widget (QToolButton, NextButton)
+#: ui/PaletteManager.ui:252
+#, kde-format
+msgid "&Next"
+msgstr "&Nākamais"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/PaletteManager.ui:264
+#, kde-format
+msgid "Current scheme"
+msgstr "Pašreizējā sērija"
+
+#. i18n: ectx: property (text), widget (QLabel, CurrentScheme)
+#: ui/PaletteManager.ui:271
+#, kde-format
+msgid "TextLabel"
+msgstr "TextLabel"
+
+#. i18n: ectx: property (text), widget (QPushButton, Calibrate)
+#: ui/PaletteManager.ui:296
+#, kde-format
+msgid "Calibrate Flosses"
+msgstr "Kalibrēt diegus"
+
+#. i18n: ectx: property (text), widget (QPushButton, PickColor)
+#: ui/PaletteManager.ui:303
+#, kde-format
+msgid "Pick Color"
+msgstr "Izvēlēties krāsu"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, ReassignSymbols)
+#: ui/PaletteManager.ui:310
+#, kde-format
+msgid ""
+"Give every floss a new symbol, spread across the symbol library so that they "
+"are easier to tell apart"
+msgstr ""
+"Piešķirt katram diegam jaunu simbolu no visas simbolu bibliotēkas, lai tos "
+"būtu vieglāk atšķirt"
+
+#. i18n: ectx: property (text), widget (QPushButton, ReassignSymbols)
+#: ui/PaletteManager.ui:313
+#, kde-format
+msgid "Reassign Symbols"
+msgstr "Piešķirt simbolus no jauna"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PatternConfigPage)
+#: ui/PatternConfigPage.ui:14
+#, kde-format
+msgid "Pattern Configuration"
+msgstr "Raksta konfigurācija"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ui/PatternElement.ui:70 ui/PatternElement.ui:116 ui/PatternElement.ui:147
+#: ui/PatternElement.ui:189
+#, kde-format
+msgid "As"
+msgstr "Kā"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, ShowScales)
+#: ui/PatternElement.ui:179
+#, kde-format
+msgid "Not currently implemented"
+msgstr "Pašlaik nav realizēts"
+
+#. i18n: ectx: property (text), widget (QCheckBox, ShowScales)
+#: ui/PatternElement.ui:182
+#, kde-format
+msgid "Show scales"
+msgstr "Rādīt skalas"
+
+#. i18n: ectx: property (text), widget (QCheckBox, ShowPlan)
+#: ui/PatternElement.ui:225
+#, kde-format
+msgid "Show map"
+msgstr "Rādīt karti"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: ui/PrinterConfigPage.ui:24 ui/PrintSetup.ui:49
+#, kde-format
+msgid "Pages"
+msgstr "Lappuses"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/PrinterConfigPage.ui:32
+#, kde-format
+msgid "Default paper size"
+msgstr "Noklusējuma papīra izmērs"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, PageSize)
+#. i18n: ectx: property (toolTip), widget (KComboBox, kcfg_Page_Size)
+#: ui/PrinterConfigPage.ui:45 ui/PrintSetup.ui:210
+#, kde-format
+msgid "Select a paper size"
+msgstr "Izvēlieties papīra izmēru"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, Orientation)
+#. i18n: ectx: property (text), widget (QRadioButton, PortraitRadioButton)
+#: ui/PrinterConfigPage.ui:56 ui/PrintSetup.ui:227
+#, kde-format
+msgid "Portrait"
+msgstr "Portrets"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, Orientation)
+#. i18n: ectx: property (text), widget (QRadioButton, LandscapeRadioButton)
+#: ui/PrinterConfigPage.ui:69 ui/PrintSetup.ui:232
+#, kde-format
+msgid "Landscape"
+msgstr "Ainava"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#. i18n: ectx: property (text), widget (QLabel, label_14)
+#: ui/PrinterConfigPage.ui:89 ui/PrinterConfigPage.ui:202
+#: ui/PrinterConfigPage.ui:531 ui/PrinterConfigPage.ui:754
+#, kde-format
+msgctxt "Left margin"
+msgid "Left"
+msgstr "Kreisā"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#. i18n: ectx: property (text), widget (QLabel, label_15)
+#: ui/PrinterConfigPage.ui:109 ui/PrinterConfigPage.ui:222
+#: ui/PrinterConfigPage.ui:551 ui/PrinterConfigPage.ui:774
+#, kde-format
+msgctxt "Right margin"
+msgid "Right"
+msgstr "Labā"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#. i18n: ectx: property (text), widget (QLabel, label_12)
+#. i18n: ectx: property (text), widget (QLabel, label_16)
+#: ui/PrinterConfigPage.ui:129 ui/PrinterConfigPage.ui:242
+#: ui/PrinterConfigPage.ui:571 ui/PrinterConfigPage.ui:794
+#, kde-format
+msgctxt "Top margin"
+msgid "Top"
+msgstr "Augšējā"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#. i18n: ectx: property (text), widget (QLabel, label_13)
+#. i18n: ectx: property (text), widget (QLabel, label_17)
+#: ui/PrinterConfigPage.ui:149 ui/PrinterConfigPage.ui:262
+#: ui/PrinterConfigPage.ui:591 ui/PrinterConfigPage.ui:814
+#, kde-format
+msgctxt "Bottom margin"
+msgid "Bottom"
+msgstr "Apakšējā"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: ui/PrinterConfigPage.ui:188
+#, kde-format
+msgid "Pattern Element"
+msgstr "Raksta elements"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_11)
+#: ui/PrinterConfigPage.ui:287
+#, kde-format
+msgid "Cells"
+msgstr "Šūnas"
+
+#. i18n: ectx: property (text), widget (QLabel, label_27)
+#: ui/PrinterConfigPage.ui:295
+#, kde-format
+msgid "Minimum cell size (mm)"
+msgstr "Minimālais šūnas izmērs (mm)"
+
+#. i18n: ectx: property (text), widget (QLabel, label_28)
+#: ui/PrinterConfigPage.ui:308
+#, kde-format
+msgid "Minimum overflow"
+msgstr "Minimālā pārpilde"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_12)
+#: ui/PrinterConfigPage.ui:326
+#, kde-format
+msgid "Selections"
+msgstr "Atlases"
+
+#. i18n: ectx: property (text), widget (QLabel, label_29)
+#: ui/PrinterConfigPage.ui:332
+#, kde-format
+msgid "Selected area color"
+msgstr "Atlasītā apgabala krāsa"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
+#: ui/PrinterConfigPage.ui:378
+#, kde-format
+msgid "Text Element"
+msgstr "Teksta elements"
+
+#. i18n: ectx: property (text), widget (QLabel, label_21)
+#. i18n: ectx: property (toolTip), widget (QToolButton, TextColor)
+#: ui/PrinterConfigPage.ui:390 ui/TextElement.ui:463
+#, kde-format
+msgid "Text color"
+msgstr "Teksta krāsa"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_6)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_9)
+#: ui/PrinterConfigPage.ui:410 ui/PrinterConfigPage.ui:693
+#, kde-format
+msgctxt "Fill the background"
+msgid "Background"
+msgstr "Fons"
+
+#. i18n: ectx: property (text), widget (QLabel, label_20)
+#. i18n: ectx: property (text), widget (QLabel, label_25)
+#: ui/PrinterConfigPage.ui:419 ui/PrinterConfigPage.ui:706
+#, kde-format
+msgctxt "Background color"
+msgid "Color"
+msgstr "Krāsa"
+
+#. i18n: ectx: property (text), widget (QLabel, label_18)
+#. i18n: ectx: property (text), widget (QLabel, label_23)
+#: ui/PrinterConfigPage.ui:481 ui/PrinterConfigPage.ui:651
+#, kde-format
+msgctxt "Border color"
+msgid "Color"
+msgstr "Krāsa"
+
+#. i18n: ectx: property (text), widget (QLabel, label_19)
+#. i18n: ectx: property (text), widget (QLabel, label_24)
+#: ui/PrinterConfigPage.ui:498 ui/PrinterConfigPage.ui:668
+#, kde-format
+msgid "Thickness"
+msgstr "Biezums"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_10)
+#: ui/PrinterConfigPage.ui:839
+#, kde-format
+msgid "Elements"
+msgstr "Elementi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_KeyElement_SymbolColumn)
+#: ui/PrinterConfigPage.ui:845
+#, kde-format
+msgid "Symbols"
+msgstr "Simboli"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, Templates)
+#: ui/PrintSetup.ui:68
+#, kde-format
+msgid "Create a default layout"
+msgstr "Izveidot noklusējuma izkārtojumu"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, AddPage)
+#: ui/PrintSetup.ui:107
+#, kde-format
+msgid "Append a page"
+msgstr "Pievienot lappusi beigās"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, InsertPage)
+#: ui/PrintSetup.ui:149
+#, kde-format
+msgid "Insert a page before the selected page"
+msgstr "Ievietot lappusi pirms atlasītās lappuses"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, DeletePage)
+#: ui/PrintSetup.ui:188
+#, kde-format
+msgid "Delete the selected page"
+msgstr "Dzēst atlasīto lappusi"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, Orientation)
+#: ui/PrintSetup.ui:223
+#, kde-format
+msgid "Select the paper orientation"
+msgstr "Izvēlieties papīra orientāciju"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, Zoom)
+#: ui/PrintSetup.ui:246
+#, kde-format
+msgid "Zoom factor"
+msgstr "Tālummaiņas koeficients"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, SelectElement)
+#: ui/PrintSetup.ui:306
+#, kde-format
+msgid "Select an element"
+msgstr "Atlasīt elementu"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, TextElement)
+#: ui/PrintSetup.ui:328
+#, kde-format
+msgid "Insert a text element"
+msgstr "Ievietot teksta elementu"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, PatternElement)
+#: ui/PrintSetup.ui:353
+#, kde-format
+msgid "Insert a pattern element"
+msgstr "Ievietot raksta elementu"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, ImageElement)
+#: ui/PrintSetup.ui:375
+#, kde-format
+msgid "Insert a picture element"
+msgstr "Ievietot attēla elementu"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, KeyElement)
+#: ui/PrintSetup.ui:385
+#, kde-format
+msgid "Insert a key element"
+msgstr "Ievietot apzīmējumu elementu"
+
+#. i18n: ectx: property (toolTip), widget (QListWidget, Pages)
+#: ui/PrintSetup.ui:456
+#, kde-format
+msgid "Page list"
+msgstr "Lappušu saraksts"
+
+#. i18n: ectx: property (toolTip), widget (QScrollArea, PagePreview)
+#: ui/PrintSetup.ui:484
+#, kde-format
+msgid "Page preview"
+msgstr "Lappuses priekšskatījums"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SymbolSelector)
+#: ui/SymbolSelector.ui:14
+#, kde-format
+msgid "Symbol Selection"
+msgstr "Simbolu izvēle"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, MarginTop)
+#: ui/TextElement.ui:39
+#, kde-format
+msgid "Top margin in mm, internal to the border."
+msgstr "Augšējā mala mm, apmales iekšpusē."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, MarginLeft)
+#: ui/TextElement.ui:68
+#, kde-format
+msgid "Left margin in mm, internal to the border."
+msgstr "Kreisā mala mm, apmales iekšpusē."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, MarginRight)
+#: ui/TextElement.ui:97
+#, kde-format
+msgid "Right margin in mm, internal to the border."
+msgstr "Labā mala mm, apmales iekšpusē."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, MarginBottom)
+#: ui/TextElement.ui:126
+#, kde-format
+msgid "Bottom margin in mm, internal to the border."
+msgstr "Apakšējā mala mm, apmales iekšpusē."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, ShowBorder)
+#: ui/TextElement.ui:164
+#, kde-format
+msgid "Show border around the text box"
+msgstr "Rādīt apmali ap teksta lodziņu"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, FillBackground)
+#: ui/TextElement.ui:235
+#, kde-format
+msgid "Fill the background with a color"
+msgstr "Aizpildīt fonu ar krāsu"
+
+#. i18n: ectx: property (toolTip), widget (KColorCombo, BackgroundColor)
+#: ui/TextElement.ui:255
+#, kde-format
+msgid "Background color"
+msgstr "Fona krāsa"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, BackgroundTransparency)
+#: ui/TextElement.ui:272
+#, kde-format
+msgid "Transparency of the text box"
+msgstr "Teksta lodziņa caurspīdīgums"
+
+#. i18n: ectx: property (toolTip), widget (QFontComboBox, FontFamily)
+#: ui/TextElement.ui:288
+#, kde-format
+msgid "Text font family"
+msgstr "Teksta fontu saime"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, PointSize)
+#: ui/TextElement.ui:301
+#, kde-format
+msgid "Text point size"
+msgstr "Teksta izmērs punktos"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, BoldButton)
+#: ui/TextElement.ui:330
+#, kde-format
+msgid "Bold text"
+msgstr "Treknraksts"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, ItalicButton)
+#: ui/TextElement.ui:349
+#, kde-format
+msgid "Italics text"
+msgstr "Slīpraksts"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, UnderlineButton)
+#: ui/TextElement.ui:368
+#, kde-format
+msgid "Underline text"
+msgstr "Pasvītrots teksts"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, AlignLeft)
+#: ui/TextElement.ui:387
+#, kde-format
+msgid "Align left"
+msgstr "Līdzināt pa kreisi"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, AlignHCenter)
+#: ui/TextElement.ui:406
+#, kde-format
+msgid "Align centrally"
+msgstr "Līdzināt centrā"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, AlignRight)
+#: ui/TextElement.ui:425
+#, kde-format
+msgid "Align right"
+msgstr "Līdzināt pa labi"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, AlignJustify)
+#: ui/TextElement.ui:444
+#, kde-format
+msgid "Align justified"
+msgstr "Līdzināt abās malās"
